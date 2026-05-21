@@ -109,6 +109,30 @@ function ArticleHero({ article }) {
   );
 }
 
+function FeaturedCover({ article }) {
+  if (!article.cover) return null;
+  return (
+    <section style={{
+      background: '#000',
+      padding: '0 48px',
+    }}>
+      <figure style={{
+        maxWidth: 720, margin: '0 auto',
+      }}>
+        <div style={{
+          background: '#0A0A0A',
+          border: '1px solid rgba(255,255,255,0.08)',
+          aspectRatio: '16 / 9',
+          backgroundImage: `url(${article.cover})`,
+          backgroundSize: 'contain',
+          backgroundRepeat: 'no-repeat',
+          backgroundPosition: 'center',
+        }} />
+      </figure>
+    </section>
+  );
+}
+
 function TableOfContents({ headings }) {
   const [active, setActive] = useAP(headings[0]?.id);
   useAPEffect(() => {
@@ -328,6 +352,7 @@ function ArticleApp() {
     <div data-screen-label="TVL Tech · Article">
       <Header onCtaClick={() => setContactOpen(true)} />
       <ArticleHero article={article} />
+      <FeaturedCover article={article} />
       <div style={{ background: '#000', padding: '64px 48px 96px' }}>
         <div style={{
           maxWidth: 1200, margin: '0 auto',

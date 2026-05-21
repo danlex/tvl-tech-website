@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <!-- cloud (composite of overlapping ellipses) -->
+  <g fill="#F4F0E7">
+    <ellipse cx="160" cy="62" rx="74" ry="20"/>
+    <ellipse cx="124" cy="50" rx="22" ry="20"/>
+    <ellipse cx="158" cy="42" rx="28" ry="22"/>
+    <ellipse cx="196" cy="52" rx="22" ry="20"/>
+  </g>
+
+  <!-- droplets -->
+  <g fill="#FF4931">
+    <path d="M132,90 q-4,8 0,14 q4,-6 0,-14 z"/>
+    <path d="M160,96 q-4,8 0,14 q4,-6 0,-14 z"/>
+    <path d="M188,90 q-4,8 0,14 q4,-6 0,-14 z"/>
+  </g>
+
+  <!-- lake (flat ellipse) -->
+  <ellipse cx="160" cy="138" rx="116" ry="14" fill="#FF4931"/>
+  <!-- ripples -->
+  <ellipse cx="160" cy="138" rx="76" ry="9" fill="none" stroke="#fff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <ellipse cx="160" cy="138" rx="40" ry="5" fill="none" stroke="#fff" stroke-opacity="0.5" stroke-width="1.2"/>
+</svg>

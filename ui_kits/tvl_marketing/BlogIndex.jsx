@@ -135,106 +135,113 @@ function FilterBar({ categories, active, onChange, search, onSearchChange }) {
 
 function ArticleCard({ article, large = false }) {
   const [hover, setHover] = useBI(false);
+  const cover = (
+    <div className="tvl-blog-cover" style={{
+      position: 'relative',
+      background: '#000',
+      backgroundImage: `url(${article.cover || '../../assets/pattern-grid.svg'})`,
+      backgroundSize: article.cover ? 'contain' : (large ? '120px 120px' : '80px 80px'),
+      backgroundPosition: 'center',
+      backgroundRepeat: 'no-repeat',
+      overflow: 'hidden',
+      ...(large
+        ? { width: '100%', aspectRatio: '16 / 9', borderRight: '1px solid rgba(255,255,255,0.08)' }
+        : { height: 200, borderBottom: '1px solid rgba(255,255,255,0.08)' }),
+    }}>
+      <div style={{
+        position: 'absolute', top: 16, left: 16,
+        background: '#FF4931',
+        color: '#fff',
+        padding: '6px 12px',
+        fontFamily: 'Open Sans, sans-serif',
+        fontSize: 10, fontWeight: 700,
+        textTransform: 'uppercase', letterSpacing: '0.16em',
+      }}>{article.category}</div>
+    </div>
+  );
+
+  const body = (
+    <div style={{
+      padding: large ? '40px 48px' : '24px',
+      display: 'flex', flexDirection: 'column',
+      ...(large ? { justifyContent: 'center' } : {}),
+    }}>
+      <div style={{
+        display: 'flex', gap: 16,
+        fontFamily: 'Open Sans, sans-serif',
+        fontSize: 11, fontWeight: 600,
+        textTransform: 'uppercase', letterSpacing: '0.12em',
+        color: '#777',
+        marginBottom: 16,
+      }}>
+        <span>{fmtDate(article.date)}</span>
+        <span>·</span>
+        <span>{article.readTime} min</span>
+      </div>
+      <h3 style={{
+        fontFamily: "'Open Sans', sans-serif",
+        fontSize: large ? 'clamp(28px, 3vw, 36px)' : 22,
+        fontWeight: 700,
+        lineHeight: 1.15,
+        letterSpacing: '-0.01em',
+        color: hover ? '#FF4931' : '#fff',
+        margin: 0, marginBottom: 16,
+        textWrap: 'balance',
+        transition: 'color 220ms',
+      }}>{article.title}</h3>
+      <p style={{
+        fontFamily: 'Open Sans, sans-serif',
+        fontSize: large ? 17 : 15,
+        lineHeight: 1.55,
+        color: '#C9C7C2',
+        margin: 0,
+        textWrap: 'pretty',
+        display: '-webkit-box',
+        WebkitLineClamp: 3,
+        WebkitBoxOrient: 'vertical',
+        overflow: 'hidden',
+      }}>{article.excerpt}</p>
+      <div style={{
+        marginTop: 24,
+        paddingTop: 24,
+        borderTop: '1px solid rgba(255,255,255,0.08)',
+        display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+        fontFamily: 'Open Sans, sans-serif',
+      }}>
+        <div>
+          <div style={{ fontSize: 13, fontWeight: 600, color: '#fff' }}>{article.author}</div>
+          <div style={{ fontSize: 11, color: '#777', textTransform: 'uppercase', letterSpacing: '0.12em', marginTop: 2 }}>{article.role}</div>
+        </div>
+        <div style={{
+          color: hover ? '#FF4931' : '#777',
+          transition: 'color 220ms, transform 220ms',
+          transform: hover ? 'translateX(4px)' : 'translateX(0)',
+        }}>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  );
+
   return (
     <a href={`article.html?slug=${article.slug}`}
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
+      className={large ? 'tvl-bi-large' : ''}
       style={{
         textDecoration: 'none',
-        display: 'block',
         background: '#0A0A0A',
         border: '1px solid ' + (hover ? '#FF4931' : 'rgba(255,255,255,0.08)'),
         transition: 'border 220ms',
         height: '100%',
+        ...(large
+          ? { display: 'grid', gridTemplateColumns: '1fr 1fr', alignItems: 'stretch' }
+          : { display: 'block' }),
       }}>
-      {/* Visual header */}
-      <div style={{
-        position: 'relative',
-        height: large ? 280 : 200,
-        background: '#000',
-        backgroundImage: 'url(../../assets/pattern-grid.svg)',
-        backgroundSize: large ? '120px 120px' : '80px 80px',
-        backgroundPosition: 'center',
-        overflow: 'hidden',
-        borderBottom: '1px solid rgba(255,255,255,0.08)',
-      }}>
-        <div style={{
-          position: 'absolute', inset: 0,
-          background: hover
-            ? 'linear-gradient(135deg, rgba(255,73,49,0.25) 0%, rgba(0,0,0,0.6) 100%)'
-            : 'linear-gradient(135deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.85) 100%)',
-          transition: 'background 220ms',
-        }} />
-        <div style={{
-          position: 'absolute', top: 16, left: 16,
-          background: '#FF4931',
-          color: '#fff',
-          padding: '6px 12px',
-          fontFamily: 'Open Sans, sans-serif',
-          fontSize: 10, fontWeight: 700,
-          textTransform: 'uppercase', letterSpacing: '0.16em',
-        }}>{article.category}</div>
-      </div>
-      {/* Body */}
-      <div style={{ padding: large ? '32px' : '24px' }}>
-        <div style={{
-          display: 'flex', gap: 16,
-          fontFamily: 'Open Sans, sans-serif',
-          fontSize: 11, fontWeight: 600,
-          textTransform: 'uppercase', letterSpacing: '0.12em',
-          color: '#777',
-          marginBottom: 16,
-        }}>
-          <span>{fmtDate(article.date)}</span>
-          <span>·</span>
-          <span>{article.readTime} min</span>
-        </div>
-        <h3 style={{
-          fontFamily: "'Open Sans', sans-serif",
-          fontSize: large ? 'clamp(28px, 3vw, 36px)' : 22,
-          fontWeight: 700,
-          lineHeight: 1.15,
-          letterSpacing: '-0.01em',
-          color: hover ? '#FF4931' : '#fff',
-          margin: 0, marginBottom: 16,
-          textWrap: 'balance',
-          transition: 'color 220ms',
-        }}>{article.title}</h3>
-        <p style={{
-          fontFamily: 'Open Sans, sans-serif',
-          fontSize: large ? 17 : 15,
-          lineHeight: 1.55,
-          color: '#C9C7C2',
-          margin: 0,
-          textWrap: 'pretty',
-          // clamp to 3 lines
-          display: '-webkit-box',
-          WebkitLineClamp: 3,
-          WebkitBoxOrient: 'vertical',
-          overflow: 'hidden',
-        }}>{article.excerpt}</p>
-        <div style={{
-          marginTop: 24,
-          paddingTop: 24,
-          borderTop: '1px solid rgba(255,255,255,0.08)',
-          display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-          fontFamily: 'Open Sans, sans-serif',
-        }}>
-          <div>
-            <div style={{ fontSize: 13, fontWeight: 600, color: '#fff' }}>{article.author}</div>
-            <div style={{ fontSize: 11, color: '#777', textTransform: 'uppercase', letterSpacing: '0.12em', marginTop: 2 }}>{article.role}</div>
-          </div>
-          <div style={{
-            color: hover ? '#FF4931' : '#777',
-            transition: 'color 220ms, transform 220ms',
-            transform: hover ? 'translateX(4px)' : 'translateX(0)',
-          }}>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-            </svg>
-          </div>
-        </div>
-      </div>
+      {cover}
+      {body}
     </a>
   );
 }

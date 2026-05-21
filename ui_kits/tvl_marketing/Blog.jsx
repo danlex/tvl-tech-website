@@ -10,6 +10,7 @@ function Blog() {
     readTime: a.readTime + ' ' + t('blog.read_time'),
     title: (a.title && a.title[lang]) || a.title,
     excerpt: (a.excerpt && a.excerpt[lang]) || a.excerpt,
+    cover: a.cover,
   }));
 
   return (
@@ -24,7 +25,7 @@ function Blog() {
               fontFamily: 'Open Sans, sans-serif', fontSize: 12, fontWeight: 700,
               textTransform: 'uppercase', letterSpacing: '0.24em',
               color: '#FF4931', marginBottom: 16,
-            }}>{t('blog.kicker')}</div>
+            }}>08 · {t('blog.kicker')}</div>
             <h2 className="tvl-section-h2" style={{
               fontFamily: "'Open Sans', sans-serif",
               fontSize: 'clamp(40px, 6vw, 80px)',
@@ -79,19 +80,20 @@ function BlogCard({ post, large }) {
           transition: 'all 200ms cubic-bezier(.22,1,.36,1)',
           minHeight: 540,
         }}>
-        {/* Cover — pattern as placeholder */}
+        {/* Cover */}
         <div className="tvl-blog-cover" style={{
           height: 280,
-          background: '#FF4931',
-          backgroundImage: 'url(../../assets/pattern-grid.svg)',
-          backgroundSize: '90px 90px',
-          backgroundRepeat: 'repeat',
-          backgroundBlendMode: 'multiply',
+          background: '#0a0a0a',
+          backgroundImage: `url(${post.cover || '../../assets/pattern-grid.svg'})`,
+          backgroundSize: post.cover ? 'contain' : '90px 90px',
+          backgroundRepeat: post.cover ? 'no-repeat' : 'repeat',
+          backgroundPosition: 'center',
           position: 'relative',
+          borderBottom: '1px solid rgba(255,255,255,0.08)',
         }}>
           <div style={{
             position: 'absolute', top: 16, left: 16,
-            background: '#000', color: '#fff',
+            background: '#FF4931', color: '#fff',
             padding: '6px 12px',
             fontFamily: 'Open Sans, sans-serif', fontSize: 11, fontWeight: 700,
             textTransform: 'uppercase', letterSpacing: '0.18em',
@@ -133,36 +135,48 @@ function BlogCard({ post, large }) {
       style={{
         background: '#000',
         border: '1px solid ' + (hover ? '#FF4931' : 'rgba(255,255,255,0.12)'),
-        padding: 24,
-        display: 'flex', flexDirection: 'column', gap: 12,
+        padding: 0,
+        display: 'flex', flexDirection: 'column',
         textDecoration: 'none', color: '#fff',
         transition: 'all 200ms',
         flex: 1,
       }}>
-      <div style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
+      <div style={{
+        height: 140,
+        background: '#0a0a0a',
+        backgroundImage: `url(${post.cover || '../../assets/pattern-grid.svg'})`,
+        backgroundSize: post.cover ? 'contain' : '60px 60px',
+        backgroundRepeat: post.cover ? 'no-repeat' : 'repeat',
+        backgroundPosition: 'center',
+        position: 'relative',
+        borderBottom: '1px solid rgba(255,255,255,0.08)',
+      }}>
         <span style={{
+          position: 'absolute', top: 12, left: 12,
           background: '#FF4931', color: '#fff',
           padding: '4px 10px',
           fontFamily: 'Open Sans, sans-serif', fontSize: 10, fontWeight: 700,
           textTransform: 'uppercase', letterSpacing: '0.18em',
         }}>{post.cat}</span>
+      </div>
+      <div style={{ padding: 24, display: 'flex', flexDirection: 'column', gap: 12, flex: 1 }}>
         <span style={{
           fontFamily: 'Open Sans, sans-serif', fontSize: 11, fontWeight: 600,
           textTransform: 'uppercase', letterSpacing: '0.16em', color: '#777',
         }}>{post.date} · {post.readTime}</span>
+        <h3 style={{
+          fontFamily: 'Open Sans, sans-serif',
+          fontSize: 22, fontWeight: 700, lineHeight: 1.25,
+          margin: 0, letterSpacing: '-0.01em',
+          color: hover ? '#FF4931' : '#fff',
+          transition: 'color 200ms',
+          textWrap: 'balance',
+        }}>{post.title}</h3>
+        <p style={{
+          fontFamily: 'Open Sans, sans-serif',
+          fontSize: 14, lineHeight: 1.55, color: '#C9C7C2', margin: 0,
+        }}>{post.excerpt}</p>
       </div>
-      <h3 style={{
-        fontFamily: 'Open Sans, sans-serif',
-        fontSize: 22, fontWeight: 700, lineHeight: 1.25,
-        margin: 0, letterSpacing: '-0.01em',
-        color: hover ? '#FF4931' : '#fff',
-        transition: 'color 200ms',
-        textWrap: 'balance',
-      }}>{post.title}</h3>
-      <p style={{
-        fontFamily: 'Open Sans, sans-serif',
-        fontSize: 14, lineHeight: 1.55, color: '#C9C7C2', margin: 0,
-      }}>{post.excerpt}</p>
     </a>
   );
 }

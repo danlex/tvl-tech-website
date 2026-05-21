@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <!-- spreadsheet -->
+  <rect x="40" y="42" width="100" height="96" rx="4" fill="#F4F0E7"/>
+  <!-- header band -->
+  <rect x="40" y="42" width="100" height="16" fill="#FF4931"/>
+  <!-- 'X' badge -->
+  <text x="50" y="55" font-family="'Open Sans', sans-serif" font-weight="700" font-size="11" fill="#fff">X</text>
+  <!-- grid -->
+  <g stroke="#1a1714" stroke-opacity="0.16" stroke-width="1">
+    <line x1="73" y1="58" x2="73" y2="138"/>
+    <line x1="106" y1="58" x2="106" y2="138"/>
+    <line x1="40" y1="78" x2="140" y2="78"/>
+    <line x1="40" y1="98" x2="140" y2="98"/>
+    <line x1="40" y1="118" x2="140" y2="118"/>
+  </g>
+  <!-- a few filled cells -->
+  <rect x="42" y="80" width="29" height="16" fill="#1a1714" opacity="0.06"/>
+  <rect x="74" y="100" width="30" height="16" fill="#1a1714" opacity="0.06"/>
+
+  <!-- arrow -->
+  <path d="M156,82 h32 v-10 l20,18 l-20,18 v-10 h-32 z" fill="#FF4931"/>
+
+  <!-- database cylinder (white, accent ellipses orange) -->
+  <ellipse cx="252" cy="120" rx="36" ry="10" fill="#F4F0E7"/>
+  <rect x="216" y="60" width="72" height="60" fill="#F4F0E7"/>
+  <ellipse cx="252" cy="60" rx="36" ry="10" fill="#FF4931"/>
+  <line x1="216" y1="80" x2="288" y2="80" stroke="#1a1714" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="216" y1="100" x2="288" y2="100" stroke="#1a1714" stroke-opacity="0.15" stroke-width="1"/>
+</svg>

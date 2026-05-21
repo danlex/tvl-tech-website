@@ -10,7 +10,7 @@ function ProblemSolution() {
   }));
 
   return (
-    <section id="servicii" style={{ background: '#000', color: '#fff', padding: '120px 48px' }}>
+    <section id="ce-facem" style={{ background: '#000', color: '#fff', padding: '120px 48px' }}>
       <div style={{ maxWidth: 1280, margin: '0 auto' }}>
         <Reveal>
           <div style={{
@@ -22,7 +22,7 @@ function ProblemSolution() {
                 fontFamily: 'Open Sans, sans-serif', fontSize: 12, fontWeight: 700,
                 textTransform: 'uppercase', letterSpacing: '0.24em',
                 color: '#FF4931', marginBottom: 16,
-              }}>{t('ps.kicker')}</div>
+              }}>01 · {t('ps.kicker')}</div>
               <h2 className="tvl-section-h2" style={{
                 fontFamily: "'Open Sans', sans-serif",
                 fontSize: 'clamp(48px, 7vw, 96px)',

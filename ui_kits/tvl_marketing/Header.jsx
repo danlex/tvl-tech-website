@@ -5,12 +5,14 @@ function Header({ onCtaClick }) {
   const [open, setOpen] = useState(false);
   const [lang, setLang] = window.i18n.useLang();
   const t = window.i18n.t;
+  const onIndex = !/(blog|article)\.html$/i.test(window.location.pathname);
+  const a = (hash) => onIndex ? hash : `index.html${hash}`;
   const links = [
-    { key: 'nav.servicii', href: '#servicii' },
-    { key: 'nav.proiecte', href: '#proiecte' },
-    { key: 'nav.despre', href: '#despre' },
+    { key: 'nav.servicii', href: a('#servicii') },
+    { key: 'nav.proiecte', href: a('#proiecte') },
+    { key: 'nav.despre', href: a('#despre') },
     { key: 'nav.blog', href: 'blog.html' },
-    { key: 'nav.contact', href: '#contact' },
+    { key: 'nav.contact', href: a('#contact') },
   ];
 
   const closeAndJump = (href) => {
@@ -28,11 +30,11 @@ function Header({ onCtaClick }) {
       display: 'flex', alignItems: 'center', justifyContent: 'space-between',
     }}>
       <div className="tvl-header-left-gap" style={{ display: 'flex', alignItems: 'center', gap: 48 }}>
-        <a href="index.html" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
-          <img src="../../assets/logo-mark.svg" width="32" height="32" alt="TVL Tech" />
+        <a href="index.html" style={{ display: 'flex', alignItems: 'center', gap: 12, textDecoration: 'none' }}>
+          <img src="../../assets/logo-mark.svg" width="44" height="44" alt="TVL Tech" />
           <span style={{
             fontFamily: "'Open Sans', sans-serif",
-            fontSize: 20, color: '#fff', letterSpacing: '0.08em',
+            fontSize: 24, fontWeight: 700, color: '#fff', letterSpacing: '0.08em',
           }}>TVL.TECH</span>
         </a>
         <nav className="tvl-desktop-nav" style={{ display: 'flex', gap: 28 }}>

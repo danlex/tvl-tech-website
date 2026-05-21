@@ -21,10 +21,12 @@ function App() {
         }}
       />
       <ProblemSolution />
-      <Projects />
       <AntiPromises />
       <Process />
+      <Services />
+      <Projects />
       <Testimonials />
+      <About />
       <Blog />
       <CTA onCtaClick={open} />
       <Footer />
