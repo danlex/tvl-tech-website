@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <!-- back small bubble (white, with check) -->
+  <path d="M50,30 h60 a10,10 0 0 1 10,10 v22 a10,10 0 0 1 -10,10 h-40 l-10,10 v-10 h-10 a10,10 0 0 1 -10,-10 v-22 a10,10 0 0 1 10,-10 z" fill="#F4F0E7"/>
+  <path d="M62,52 l8,8 l16,-16" fill="none" stroke="#FF4931" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- main bubble (orange, with { ... }) -->
+  <path d="M168,68 h106 a14,14 0 0 1 14,14 v52 a14,14 0 0 1 -14,14 h-78 l-18,18 v-18 h-10 a14,14 0 0 1 -14,-14 v-52 a14,14 0 0 1 14,-14 z" fill="#FF4931"/>
+  <text x="184" y="124" font-family="monospace" font-weight="700" font-size="46" fill="#fff">{</text>
+  <circle cx="226" cy="112" r="3.5" fill="#fff"/>
+  <circle cx="240" cy="112" r="3.5" fill="#fff"/>
+  <circle cx="254" cy="112" r="3.5" fill="#fff"/>
+  <text x="266" y="124" font-family="monospace" font-weight="700" font-size="46" fill="#fff">}</text>
+</svg>

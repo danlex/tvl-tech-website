@@ -2,8 +2,10 @@
 function Footer() {
   const [lang] = window.i18n.useLang();
   const t = window.i18n.t;
+  const onIndex = !/(blog|article)\.html$/i.test(window.location.pathname);
+  const a = (h) => (h.length > 1 && h.startsWith('#') && !onIndex) ? `index.html${h}` : h;
   const cols = [
-    { h: t('ft.studio'), items: [[t('ft.l.servicii'), '#servicii'], [t('ft.l.proiecte'), '#proiecte'], [t('ft.l.proces'), '#cum-lucram'], [t('ft.l.cariere'), '#']] },
+    { h: t('ft.studio'), items: [[t('ft.l.servicii'), a('#servicii')], [t('ft.l.proiecte'), a('#proiecte')], [t('ft.l.proces'), a('#cum-lucram')], [t('ft.l.cariere'), '#']] },
     { h: t('ft.cap'), items: [[t('ft.l.ai'), '#'], [t('ft.l.agentic'), '#'], [t('ft.l.blockchain'), '#'], [t('ft.l.custom'), '#']] },
   ];
   return (
@@ -11,8 +13,8 @@ function Footer() {
       <div className="tvl-footer-grid" style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 1.2fr', gap: 48 }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
-            <img src="../../assets/logo-mark.svg" width="32" height="32" alt="" />
-            <span style={{ fontFamily: "'Open Sans', sans-serif", fontSize: 22, letterSpacing: '0.08em' }}>TVL.TECH</span>
+            <img src="../../assets/logo-mark.svg" width="36" height="36" alt="" />
+            <span style={{ fontFamily: "'Open Sans', sans-serif", fontSize: 22, fontWeight: 700, letterSpacing: '0.08em' }}>TVL.TECH</span>
           </div>
           <div style={{ fontFamily: 'Open Sans, sans-serif', fontSize: 14, color: '#8A8884', lineHeight: 1.6, maxWidth: 380 }}>
             {t('ft.about')}

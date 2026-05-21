@@ -11,6 +11,7 @@ window.TVL_ARTICLES = [
     readTime: 9,
     featured: true,
     tags: ['Computer Vision', 'MLOps', 'Producție'],
+    cover: 'assets/blog/computer-vision-productie.svg',
   },
   {
     slug: 'smart-contracts-productie',
@@ -22,6 +23,7 @@ window.TVL_ARTICLES = [
     date: '2026-03-28',
     readTime: 12,
     tags: ['Solidity', 'Smart Contracts', 'EVM'],
+    cover: 'assets/blog/smart-contracts-productie.svg',
   },
   {
     slug: 'erp-excel-la-sistem-real',
@@ -33,6 +35,7 @@ window.TVL_ARTICLES = [
     date: '2026-03-14',
     readTime: 11,
     tags: ['ERP', 'Migrare', 'Excel'],
+    cover: 'assets/blog/erp-excel-la-sistem-real.svg',
   },
   {
     slug: 'agentic-framework-cotare',
@@ -45,6 +48,7 @@ window.TVL_ARTICLES = [
     readTime: 14,
     featured: true,
     tags: ['LangGraph', 'Gemini', 'OCR', 'Case Study'],
+    cover: 'assets/blog/agentic-framework-cotare.svg',
   },
   {
     slug: 'rag-vs-fine-tuning',
@@ -56,6 +60,7 @@ window.TVL_ARTICLES = [
     date: '2026-02-08',
     readTime: 8,
     tags: ['RAG', 'LLM', 'Architecture'],
+    cover: 'assets/blog/rag-vs-fine-tuning.svg',
   },
   {
     slug: 'ebsi-identitate-europeana',
@@ -67,6 +72,7 @@ window.TVL_ARTICLES = [
     date: '2026-01-22',
     readTime: 10,
     tags: ['EBSI', 'Identity', 'EU'],
+    cover: 'assets/blog/ebsi-identitate-europeana.svg',
   },
   {
     slug: 'data-lake-google-cloud',
@@ -78,6 +84,7 @@ window.TVL_ARTICLES = [
     date: '2026-01-09',
     readTime: 7,
     tags: ['GCP', 'BigQuery', 'Data Engineering'],
+    cover: 'assets/blog/data-lake-google-cloud.svg',
   },
   {
     slug: 'function-calling-saas',
@@ -89,6 +96,7 @@ window.TVL_ARTICLES = [
     date: '2025-12-18',
     readTime: 9,
     tags: ['OpenAI', 'Function Calling', 'SaaS'],
+    cover: 'assets/blog/function-calling-saas.svg',
   },
   {
     slug: 'echipa-eMAG-la-tvl',
@@ -100,6 +108,7 @@ window.TVL_ARTICLES = [
     date: '2025-12-04',
     readTime: 6,
     tags: ['Echipă', 'Cultură', 'Leadership'],
+    cover: 'assets/blog/echipa-eMAG-la-tvl.svg',
   },
 ];
 

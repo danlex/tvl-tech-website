@@ -15,7 +15,7 @@ function Process() {
           fontFamily: 'Open Sans, sans-serif', fontSize: 12, fontWeight: 700,
           textTransform: 'uppercase', letterSpacing: '0.24em',
           color: '#FF4931', marginBottom: 16,
-        }}>{t('proc.kicker')}</div>
+        }}>03 · {t('proc.kicker')}</div>
         <h2 className="tvl-section-h2" style={{
           fontFamily: "'Open Sans', sans-serif",
           fontSize: 'clamp(40px, 6vw, 80px)',

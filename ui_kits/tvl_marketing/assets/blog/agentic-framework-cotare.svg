@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <!-- antenna -->
+  <line x1="160" y1="14" x2="160" y2="34" stroke="#F4F0E7" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="160" cy="14" r="5" fill="#FF4931"/>
+
+  <!-- robot head -->
+  <rect x="92" y="36" width="136" height="108" rx="22" fill="#F4F0E7"/>
+  <!-- screen panel -->
+  <rect x="108" y="56" width="104" height="60" rx="10" fill="#1a1714"/>
+  <!-- eyes -->
+  <circle cx="134" cy="86" r="9" fill="#FF4931"/>
+  <circle cx="186" cy="86" r="9" fill="#FF4931"/>
+  <!-- speaker grille -->
+  <g fill="#1a1714">
+    <rect x="138" y="126" width="6" height="6" rx="1.5"/>
+    <rect x="148" y="126" width="6" height="6" rx="1.5"/>
+    <rect x="158" y="126" width="6" height="6" rx="1.5"/>
+    <rect x="168" y="126" width="6" height="6" rx="1.5"/>
+    <rect x="178" y="126" width="6" height="6" rx="1.5"/>
+  </g>
+  <!-- ears/bolts -->
+  <rect x="80" y="76" width="14" height="32" rx="3" fill="#F4F0E7"/>
+  <rect x="226" y="76" width="14" height="32" rx="3" fill="#F4F0E7"/>
+</svg>

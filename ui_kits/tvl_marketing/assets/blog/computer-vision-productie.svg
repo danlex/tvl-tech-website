@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <!-- camera body -->
+  <rect x="64" y="50" width="128" height="84" rx="10" fill="#F4F0E7"/>
+  <!-- viewfinder bump -->
+  <rect x="92" y="38" width="40" height="14" rx="3" fill="#F4F0E7"/>
+  <!-- lens housing -->
+  <circle cx="116" cy="92" r="30" fill="#1a1714"/>
+  <!-- lens -->
+  <circle cx="116" cy="92" r="22" fill="#FF4931"/>
+  <!-- lens center -->
+  <circle cx="116" cy="92" r="9" fill="#1a1714"/>
+  <!-- record dot -->
+  <circle cx="174" cy="62" r="4" fill="#FF4931"/>
+  <!-- product box -->
+  <rect x="222" y="92" width="48" height="48" fill="#F4F0E7"/>
+  <!-- detection brackets -->
+  <g fill="none" stroke="#FF4931" stroke-width="3" stroke-linecap="square">
+    <polyline points="214,86 214,80 222,80"/>
+    <polyline points="270,80 278,80 278,86"/>
+    <polyline points="214,146 214,140 222,140"/>
+    <polyline points="270,140 278,140 278,146"/>
+  </g>
+</svg>

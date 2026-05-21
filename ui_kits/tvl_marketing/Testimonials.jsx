@@ -6,8 +6,8 @@ function Testimonials() {
   const t = window.i18n.t;
   const META = [
     { name: 'Andrei Mocanu', company: 'Steelpoint Manufacturing' },
-    { name: 'Iulia P\u0103curar', company: 'Helio Logistics' },
-    { name: 'Marek Strz\u0119bicki', company: 'Vault0 Custody' },
+    { name: 'Iulia Păcurar', company: 'Helio Logistics' },
+    { name: 'Marek Strzębicki', company: 'Vault0 Custody' },
     { name: 'Sophie Renard', company: 'Atelier Vingt' },
   ];
   const quotes = META.map((m, i) => ({
@@ -19,78 +19,119 @@ function Testimonials() {
 
   const [i, setI] = useState_T(0);
   const q = quotes[i];
+  const next = () => setI((i + 1) % quotes.length);
+  const prev = () => setI((i - 1 + quotes.length) % quotes.length);
 
   return (
-    <section id="proiecte" style={{ background: '#000', color: '#fff', padding: '120px 48px', position: 'relative', overflow: 'hidden' }}>
+    <section id="testimoniale" style={{
+      background: '#000',
+      color: '#fff',
+      padding: '96px 48px',
+      position: 'relative',
+      overflow: 'hidden',
+    }}>
       <div style={{
         position: 'absolute', bottom: -40, left: -40,
-        width: 280, height: 280,
+        width: 240, height: 240,
         backgroundImage: 'url(../../assets/pattern-grid.svg)',
-        backgroundSize: '100px 100px', opacity: 0.14,
+        backgroundSize: '100px 100px', opacity: 0.10,
       }} />
       <div style={{ maxWidth: 1280, margin: '0 auto', position: 'relative' }}>
-        <div style={{
-          fontFamily: 'Open Sans, sans-serif', fontSize: 12, fontWeight: 700,
-          textTransform: 'uppercase', letterSpacing: '0.24em',
-          color: '#FF4931', marginBottom: 16,
-        }}>{t('tm.kicker')}</div>
-        <h2 className="tvl-section-h2" style={{
-          fontFamily: "'Open Sans', sans-serif",
-          fontSize: 'clamp(40px, 6vw, 80px)',
-          lineHeight: 0.95,
-          textTransform: 'uppercase',
-          margin: 0, marginBottom: 56, maxWidth: 980,
-        }}>
-          {t('tm.title.a')}<br/>{t('tm.title.b') ? `${t('tm.title.b')} ` : ''}<span style={{ color: '#FF4931' }}>{t('tm.title.c')}</span>
-        </h2>
-
-        <div className="tvl-tm-body" style={{
-          display: 'grid', gridTemplateColumns: '1fr auto', gap: 64,
-          alignItems: 'flex-end', minHeight: 360,
+        <div className="tvl-tm-header" style={{
+          display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between',
+          gap: 32, flexWrap: 'wrap', marginBottom: 40,
         }}>
           <div>
             <div style={{
+              fontFamily: 'Open Sans, sans-serif', fontSize: 12, fontWeight: 700,
+              textTransform: 'uppercase', letterSpacing: '0.24em',
+              color: '#FF4931', marginBottom: 16,
+            }}>06 · {t('tm.kicker')}</div>
+            <h2 className="tvl-section-h2" style={{
               fontFamily: "'Open Sans', sans-serif",
-              fontSize: 120, lineHeight: 0.6, color: '#FF4931', marginBottom: 8,
-            }}>"</div>
-            <blockquote style={{
-              fontFamily: 'Open Sans, sans-serif',
-              fontSize: 'clamp(22px, 2.6vw, 36px)',
-              fontWeight: 400, lineHeight: 1.35,
-              color: '#fff', margin: 0, maxWidth: 1000,
+              fontSize: 'clamp(36px, 5vw, 64px)',
+              lineHeight: 0.95,
+              textTransform: 'uppercase',
+              margin: 0, maxWidth: 880,
               textWrap: 'balance',
-            }}>{q.quote}</blockquote>
-            <div style={{
-              marginTop: 40,
-              display: 'flex', gap: 32, alignItems: 'center',
-              paddingTop: 24, borderTop: '1px solid rgba(255,255,255,0.15)',
             }}>
-              <div>
-                <div style={{
-                  fontFamily: 'Open Sans, sans-serif', fontSize: 16, fontWeight: 700, color: '#fff',
-                }}>{q.name}</div>
-                <div style={{
-                  fontFamily: 'Open Sans, sans-serif', fontSize: 13, color: '#8A8884',
-                }}>{q.role} · {q.company}</div>
-              </div>
-            </div>
+              {t('tm.title.a')} {t('tm.title.b') ? `${t('tm.title.b')} ` : ''}<span style={{ color: '#FF4931' }}>{t('tm.title.c')}</span>
+            </h2>
           </div>
-          <div className="tvl-tm-nav" style={{ display: 'flex', flexDirection: 'column', gap: 12, alignItems: 'flex-end' }}>
-            <div style={{
-              fontFamily: "'Open Sans', sans-serif", fontSize: 24, color: '#777', letterSpacing: '0.08em',
-            }}>{String(i + 1).padStart(2,'0')} / {String(quotes.length).padStart(2,'0')}</div>
-            <div style={{ display: 'flex', gap: 8 }}>
-              <button onClick={() => setI((i - 1 + quotes.length) % quotes.length)} style={navBtn}>←</button>
-              <button onClick={() => setI((i + 1) % quotes.length)} style={navBtn}>→</button>
+        </div>
+
+        <div className="tvl-tm-card" style={{
+          background: '#FF4931',
+          padding: 'clamp(32px, 4.5vw, 64px)',
+          position: 'relative',
+          overflow: 'hidden',
+        }}>
+          <div aria-hidden="true" style={{
+            position: 'absolute', top: 0, right: 0,
+            width: 140, height: 140,
+            backgroundImage: `
+              linear-gradient(rgba(0,0,0,0.10) 1px, transparent 1px),
+              linear-gradient(90deg, rgba(0,0,0,0.10) 1px, transparent 1px)
+            `,
+            backgroundSize: '20px 20px',
+            pointerEvents: 'none',
+            maskImage: 'radial-gradient(ellipse at 100% 0%, rgba(0,0,0,1), rgba(0,0,0,0) 70%)',
+            WebkitMaskImage: 'radial-gradient(ellipse at 100% 0%, rgba(0,0,0,1), rgba(0,0,0,0) 70%)',
+          }} />
+
+          <div style={{
+            fontFamily: "'Open Sans', sans-serif",
+            fontSize: 96, lineHeight: 0.6,
+            color: '#000', marginBottom: 16, userSelect: 'none',
+          }}>"</div>
+
+          <blockquote className="tvl-tm-quote" style={{
+            fontFamily: 'Open Sans, sans-serif',
+            fontSize: 'clamp(20px, 2.4vw, 32px)',
+            fontWeight: 400, lineHeight: 1.4,
+            color: '#fff', margin: 0, maxWidth: 1000,
+            textWrap: 'balance',
+            position: 'relative',
+          }}>{q.quote}</blockquote>
+
+          <div className="tvl-tm-meta" style={{
+            marginTop: 32, paddingTop: 24,
+            borderTop: '1px solid rgba(0,0,0,0.22)',
+            display: 'flex', justifyContent: 'space-between', alignItems: 'center',
+            gap: 24, flexWrap: 'wrap',
+            position: 'relative',
+          }}>
+            <div>
+              <div style={{
+                fontFamily: 'Open Sans, sans-serif', fontSize: 16,
+                fontWeight: 700, color: '#fff',
+              }}>{q.name}</div>
+              <div style={{
+                fontFamily: 'Open Sans, sans-serif', fontSize: 13,
+                color: 'rgba(0,0,0,0.75)',
+              }}>{q.role} · {q.company}</div>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+              <span style={{
+                fontFamily: "'Open Sans', sans-serif",
+                fontSize: 14, fontWeight: 700, letterSpacing: '0.16em',
+                color: '#000',
+                fontVariantNumeric: 'tabular-nums',
+              }}>{String(i + 1).padStart(2,'0')} / {String(quotes.length).padStart(2,'0')}</span>
+              <div style={{ display: 'flex', gap: 6 }}>
+                <button onClick={prev} aria-label="Previous" style={navBtn}>←</button>
+                <button onClick={next} aria-label="Next" style={navBtn}>→</button>
+              </div>
             </div>
           </div>
         </div>
 
-        <div style={{ display: 'flex', gap: 4, marginTop: 32 }}>
+        <div style={{ display: 'flex', gap: 4, marginTop: 12 }}>
           {quotes.map((_, idx) => (
-            <button key={idx} onClick={() => setI(idx)} style={{
+            <button key={idx} onClick={() => setI(idx)} aria-label={`Testimonial ${idx + 1}`} style={{
               flex: 1, height: 2, border: 'none', cursor: 'pointer',
-              background: idx === i ? '#FF4931' : 'rgba(255,255,255,0.2)',
+              padding: 0,
+              background: idx === i ? '#FF4931' : 'rgba(255,255,255,0.18)',
               transition: 'background 200ms',
             }} />
           ))}
@@ -101,12 +142,12 @@ function Testimonials() {
 }
 
 const navBtn = {
-  width: 56, height: 56,
-  background: 'transparent', color: '#fff',
-  border: '1px solid rgba(255,255,255,0.3)',
-  fontSize: 20, cursor: 'pointer',
+  width: 44, height: 44,
+  background: 'transparent', color: '#000',
+  border: '1.5px solid #000',
+  fontSize: 18, cursor: 'pointer',
   fontFamily: 'Open Sans, sans-serif',
-  transition: 'all 200ms',
+  transition: 'background 180ms, color 180ms',
 };
 
 window.Testimonials = Testimonials;
