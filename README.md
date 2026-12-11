@@ -23,7 +23,7 @@ sitemap.xml, robots.txt, llms.txt
 - Text lives in the HTML, so search engines and AI assistants can read it without running JavaScript. A change to the Romanian page needs the same change in `en/index.html`.
 - The contact form does not send anything by itself. It opens the visitor's email app with the message filled in, addressed to contact@tvl.technology.
 - `css/site.css` was generated once from the React prototype. Classes named `x…` hold what were inline React styles; it is fine to rename them as the CSS is cleaned up.
-- The English blog posts and pages were moved from the Webflow site www.tvl.tech in December 2026. They keep the old paths, so links to www.tvl.tech keep working once the domain points here (GitHub Pages serves `/about` as `/about/`). Images were downloaded and converted to WebP under `img/blog/`, `img/project/` and `img/pages/`.
+- The English blog posts and pages were moved from the Webflow site www.tvl.tech in December 2026. They keep the old paths (for example `/about/`, `/services/ai/`, `/blog/<slug>/`), so most links to www.tvl.tech should resolve once the domain points here. Not tested yet: whether GitHub Pages redirects `/about` to `/about/` on this site. Webflow template pages that were not moved (`/product/*`, `/checkout`, `/paypal-checkout`, `/order-confirmation`, `/search`, `/blog-post-category/*`) will return 404. Images were downloaded and converted to WebP under `img/blog/`, `img/project/` and `img/pages/`.
 - `ui_kits/tvl_marketing/` is the earlier React prototype. It is kept as a design reference and is marked `noindex`.
 
 ---

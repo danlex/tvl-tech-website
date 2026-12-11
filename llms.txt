@@ -16,7 +16,7 @@ This is the work-in-progress version of the new TVL Tech website (not indexed). 
 - [ISO certifications](https://tvl-tech-org.github.io/tvl-website/iso-certifications/): ISO 9001 and ISO 27001.
 - [Contact](https://tvl-tech-org.github.io/tvl-website/contact/) and [Terms and privacy](https://tvl-tech-org.github.io/tvl-website/terms-and-conditions/).
 
-The English pages listed above were moved from www.tvl.tech and keep the same paths (for example /blog/<slug>/ and /services/ai/), so the old addresses keep working after the domain move.
+The English pages listed above were moved from www.tvl.tech and keep the same paths (for example /blog/<slug>/ and /services/ai/).
 
 ## Related
 
