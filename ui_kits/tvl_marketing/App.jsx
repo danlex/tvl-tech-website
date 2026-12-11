@@ -25,7 +25,6 @@ function App() {
       <Process />
       <Services />
       <Projects />
-      <Testimonials />
       <About />
       <Blog />
       <CTA onCtaClick={open} />

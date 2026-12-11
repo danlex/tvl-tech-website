@@ -1,0 +1,21 @@
+# TVL Tech
+
+> TVL Tech is a software studio in Bucharest working at the intersection of AI, blockchain and custom software. TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania. Leadership: Alexandru Dan (CEO), Valentin Bica (CTO), Liviu Marin (COO).
+
+This is the work-in-progress version of the new TVL Tech website (not indexed). The current public site is https://www.tvl.tech/.
+
+## Pages
+
+- [Home (RO)](https://tvl-tech-org.github.io/tvl-website/): services (AI, blockchain, custom software), how the team works, projects, leadership, contact.
+- [Home (EN)](https://tvl-tech-org.github.io/tvl-website/en/): English version of the home page.
+- [Blog (RO)](https://tvl-tech-org.github.io/tvl-website/blog/): engineering notes from TVL projects.
+
+## Related
+
+- [TVL Academy](https://academy.tvl.tech/): AI training for corporate teams, EU AI Act readiness.
+- [TVL Data Transfer](https://data.tvl.tech/): sovereign data layer for AI.
+- [Alexandru Dan](https://alexandrudan.com/): CEO of TVL Tech.
+
+## Contact
+
+contact@tvl.technology · +40 744 397 900 · +352 621 477 866

@@ -33,7 +33,7 @@ function About() {
               textTransform: 'uppercase', letterSpacing: '0.32em',
               color: '#FF4931',
               marginBottom: 24,
-            }}>07 · {t('about.kicker')}</div>
+            }}>06 · {t('about.kicker')}</div>
             <h2 className="tvl-section-h2" style={{
               fontFamily: "'Open Sans', sans-serif",
               fontSize: 'clamp(48px, 7vw, 96px)',

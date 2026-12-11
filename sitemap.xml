@@ -1,19 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tvl-tech-org.github.io/tvl-website/</loc>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://tvl-tech-org.github.io/tvl-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvl-tech-org.github.io/tvl-website/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvl-tech-org.github.io/tvl-website/"/>
   </url>
   <url>
-    <loc>https://tvl-tech-org.github.io/tvl-website/ui_kits/tvl_marketing/</loc>
-    <priority>1.0</priority>
+    <loc>https://tvl-tech-org.github.io/tvl-website/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://tvl-tech-org.github.io/tvl-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvl-tech-org.github.io/tvl-website/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvl-tech-org.github.io/tvl-website/"/>
   </url>
   <url>
-    <loc>https://tvl-tech-org.github.io/tvl-website/ui_kits/tvl_marketing/blog.html</loc>
-    <priority>0.8</priority>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/</loc>
   </url>
   <url>
-    <loc>https://tvl-tech-org.github.io/tvl-website/ui_kits/tvl_marketing/article.html</loc>
-    <priority>0.8</priority>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/computer-vision-productie/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/agentic-framework-cotare/</loc>
   </url>
 </urlset>

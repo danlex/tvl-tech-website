@@ -282,23 +282,6 @@
       "about.l3.bio":
         "Liviu aduce experiență vastă în inginerie IT și management de proiect, cu o carieră ce acoperă telecom, blockchain și AI. Excelează în a conduce proiecte tehnice complexe, a forma echipe performante și a alinia tehnologia cu obiectivele de business.",
 
-      // Testimonials
-      "tm.kicker": "Ce spun clienții noștri",
-      "tm.title.a": "Câțiva",
-      "tm.title.b": "dintre",
-      "tm.title.c": "ei.",
-      "tm.q1.quote":
-        "TVL ne-a reconstruit fluxul de detecție a defectelor în opt săptămâni. Rata de rebut a scăzut cu o treime în prima lună.",
-      "tm.q1.role": "Director Operațiuni",
-      "tm.q2.quote":
-        "Nu ne-au vândut un buzzword. Au pus întrebări două săptămâni, apoi au livrat exact ce aveam nevoie.",
-      "tm.q2.role": "CTO",
-      "tm.q3.quote":
-        "Doar auditul de smart contract a justificat colaborarea. Platforma de deasupra rulează de doi ani fără un singur incident critic.",
-      "tm.q3.role": "Fondator",
-      "tm.q4.quote":
-        "O echipă care se comportă ca parte din echipa noastră, nu ca un furnizor. Combinație rară.",
-      "tm.q4.role": "Head of Product",
 
       // Blog
       "blog.kicker": "Articole recente",
@@ -326,7 +309,7 @@
       "ft.office": "Birou",
       "ft.about":
         "Studio de software ce construiește sisteme AI, blockchain și imersive pentru companii care au nevoie de mai mult decât soluții off-the-shelf.",
-      "ft.copyright": "© 2026 TVL Tech SRL · Toate drepturile rezervate",
+      "ft.copyright": "© 2026 Triumvirate Labs SRL · TVL Tech este marcă înregistrată a Triumvirate Labs SRL",
       "ft.l.servicii": "Servicii",
       "ft.l.proiecte": "Proiecte",
       "ft.l.proces": "Proces",
@@ -631,23 +614,6 @@
       "about.l3.bio":
         "Liviu brings a wealth of expertise in IT engineering and project management, with experience spanning telecom, blockchain and AI. He excels at running complex technical projects, building high-performance teams and aligning technology with business objectives.",
 
-      // Testimonials
-      "tm.kicker": "What our clients say",
-      "tm.title.a": "A few",
-      "tm.title.b": "of",
-      "tm.title.c": "them.",
-      "tm.q1.quote":
-        "TVL rebuilt our defect-detection pipeline in eight weeks. Scrap rate dropped by a third in the first month.",
-      "tm.q1.role": "Operations Director",
-      "tm.q2.quote":
-        "They didn\u2019t sell us a buzzword. They asked questions for two weeks, then delivered exactly what we needed.",
-      "tm.q2.role": "CTO",
-      "tm.q3.quote":
-        "The smart-contract audit alone justified the engagement. The platform on top has been running for two years without a single critical incident.",
-      "tm.q3.role": "Founder",
-      "tm.q4.quote":
-        "A team that behaves like part of our team, not like a vendor. Rare combination.",
-      "tm.q4.role": "Head of Product",
 
       // Blog
       "blog.kicker": "Recent articles",
@@ -675,7 +641,7 @@
       "ft.office": "Office",
       "ft.about":
         "A software studio building AI, blockchain and immersive systems for companies that need more than off-the-shelf solutions.",
-      "ft.copyright": "© 2026 TVL Tech SRL · All rights reserved",
+      "ft.copyright": "© 2026 Triumvirate Labs SRL · TVL Tech is a registered trademark of Triumvirate Labs SRL",
       "ft.l.servicii": "Services",
       "ft.l.proiecte": "Projects",
       "ft.l.proces": "Process",

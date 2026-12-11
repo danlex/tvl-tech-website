@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <!-- LEFT person -->
+  <g transform="translate(86 92)">
+    <circle cy="-14" r="20" fill="#F4F0E7"/>
+    <path d="M-30,46 v-14 a30,30 0 0 1 60,0 v14 z" fill="#F4F0E7"/>
+  </g>
+
+  <!-- RIGHT person -->
+  <g transform="translate(234 92)">
+    <circle cy="-14" r="20" fill="#F4F0E7"/>
+    <path d="M-30,46 v-14 a30,30 0 0 1 60,0 v14 z" fill="#F4F0E7"/>
+  </g>
+
+  <!-- CENTER person (orange, taller, in front) -->
+  <g transform="translate(160 86)">
+    <circle cy="-18" r="26" fill="#FF4931"/>
+    <path d="M-38,54 v-18 a38,38 0 0 1 76,0 v18 z" fill="#FF4931"/>
+  </g>
+</svg>

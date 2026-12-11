@@ -1,4 +1,29 @@
-# TVL Tech — Design System
+# TVL Tech — website (static) and design system
+
+## Website (work in progress)
+
+The website is plain HTML, CSS and vanilla JavaScript, served by GitHub Pages from the repository root. There is no build step and no framework.
+
+```
+index.html                    Romanian home page (lang="ro")
+en/index.html                 English home page
+blog/index.html               Blog index (Romanian)
+blog/<slug>/index.html        One folder per article
+css/site.css                  All styles
+js/site.js                    Menu, contact window, project previews, blog filter, scroll reveal, hero animation
+img/                          Images used by the pages
+sitemap.xml, robots.txt, llms.txt
+```
+
+- Every page carries `<meta name="robots" content="noindex, follow">` while the site is a work in progress. Remove it, and point `canonical`, `og:url`, `hreflang`, `sitemap.xml` and `llms.txt` at `https://www.tvl.tech/`, only when the site moves to the real domain.
+- Text lives in the HTML, so search engines and AI assistants can read it without running JavaScript. A change to the Romanian page needs the same change in `en/index.html`.
+- The contact form does not send anything by itself. It opens the visitor's email app with the message filled in, addressed to contact@tvl.technology.
+- `css/site.css` was generated once from the React prototype. Classes named `x…` hold what were inline React styles; it is fine to rename them as the CSS is cleaned up.
+- `ui_kits/tvl_marketing/` is the earlier React prototype. It is kept as a design reference and is marked `noindex`.
+
+---
+
+## Design system
 
 > *"Singularity is near. See the unseen."*
 
@@ -52,7 +77,6 @@ TVL Tech Design System/
         ├── Hero.jsx
         ├── ProblemSolution.jsx
         ├── Services.jsx
-        ├── Testimonials.jsx
         ├── Header.jsx
         └── Footer.jsx
 ```

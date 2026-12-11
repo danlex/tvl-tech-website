@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De ce computer vision-ul nu rezolvă singur problemele de producție | TVL Tech</title>
+  <meta name="description" content="Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etichetare, edge cases și buy-in-ul oamenilor de pe linia de producție.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://tvl-tech-org.github.io/tvl-website/blog/computer-vision-productie/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="TVL Tech">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:title" content="De ce computer vision-ul nu rezolvă singur problemele de producție | TVL Tech">
+  <meta property="og:description" content="Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etichetare, edge cases și buy-in-ul oamenilor de pe linia de producție.">
+  <meta property="og:url" content="https://tvl-tech-org.github.io/tvl-website/blog/computer-vision-productie/">
+  <meta property="og:image" content="https://tvl-tech-org.github.io/tvl-website/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="De ce computer vision-ul nu rezolvă singur problemele de producție | TVL Tech">
+  <meta name="twitter:description" content="Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etichetare, edge cases și buy-in-ul oamenilor de pe linia de producție.">
+  <meta name="twitter:image" content="https://tvl-tech-org.github.io/tvl-website/assets/og-image.png">
+  <link rel="icon" href="../../assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/site.css">
+  <script type="application/ld+json">{
+ "@type": "Organization",
+ "@id": "https://www.tvl.tech/#organization",
+ "name": "TVL Tech",
+ "url": "https://www.tvl.tech/",
+ "logo": "https://tvl-tech-org.github.io/tvl-website/assets/logo-mark.svg",
+ "email": "contact@tvl.technology",
+ "telephone": [
+  "+40 744 397 900",
+  "+352 621 477 866"
+ ],
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Strada Nerva Traian 27-33",
+  "addressLocality": "București",
+  "postalCode": "031042",
+  "addressCountry": "RO"
+ },
+ "parentOrganization": {
+  "@type": "Organization",
+  "@id": "https://alexandrudan.com/#triumvirate-labs",
+  "name": "Triumvirate Labs SRL",
+  "legalName": "Triumvirate Labs SRL"
+ },
+ "sameAs": [
+  "https://www.tvl.tech/",
+  "https://tvltech.lu/",
+  "https://www.tvl.technology/"
+ ],
+ "@context": "https://schema.org"
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "De ce computer vision-ul nu rezolvă singur problemele de producție",
+ "description": "Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etichetare, edge cases și buy-in-ul oamenilor de pe linia de producție.",
+ "datePublished": "2026-04-12",
+ "inLanguage": "ro",
+ "mainEntityOfPage": "https://tvl-tech-org.github.io/tvl-website/blog/computer-vision-productie/",
+ "author": {
+  "@type": "Person",
+  "name": "Valentin Bica"
+ },
+ "publisher": {
+  "@id": "https://www.tvl.tech/#organization"
+ },
+ "articleSection": "AI & ML"
+}</script>
+</head>
+<body>
+<div id="root"><div data-screen-label="TVL Tech · Article"><header class="x0"><div class="tvl-header-left-gap x1"><a href="../../" class="x2"><img src="../../assets/logo-mark.svg" width="44" height="44" alt="TVL Tech"><span class="x3">TVL.TECH</span></a><nav class="tvl-desktop-nav x4"><a href="../../#servicii" class="x5">Servicii</a><a href="../../#proiecte" class="x5">Proiecte</a><a href="../../#despre" class="x5">Despre</a><a href="../../blog/" class="x5">Blog</a><a href="../../#contact" class="x5">Contact</a></nav></div><div class="tvl-desktop-cta x6"><div class="x7"><a class="lang-link x8" data-lang="ro" hreflang="ro" href="../../">RO</a><span class="x9">/</span><a class="lang-link xa" data-lang="en" hreflang="en" href="../../en/">EN</a></div><a class="xb" href="mailto:contact@tvl.technology" data-contact="">Începe un proiect</a></div><button class="tvl-mobile-burger xc" aria-label="Meniu" id="menu-btn" aria-expanded="false" aria-controls="mnav"><div class="xd"><span class="xe"></span><span class="xf"></span><span class="xg"></span></div></button><div id="mnav" hidden="" class="xh"><nav class="xi"><a href="../../#servicii" class="xj"><span class="xk">01</span><span>Servicii</span></a><a href="../../#proiecte" class="xj"><span class="xk">02</span><span>Proiecte</span></a><a href="../../#despre" class="xj"><span class="xk">03</span><span>Despre</span></a><a href="../../blog/" class="xj"><span class="xk">04</span><span>Blog</span></a><a href="../../#contact" class="xj"><span class="xk">05</span><span>Contact</span></a></nav><div class="xl"><div class="x7"><a href="../../" data-lang="ro" hreflang="ro" class="lang-link xm">RO</a><span class="x9">/</span><a href="../../en/" data-lang="en" hreflang="en" class="lang-link xn">EN</a></div><a href="mailto:contact@tvl.technology" data-contact="" class="xo">Începe un proiect</a></div></div></header><section class="x5n"><div class="x5o"></div><div class="x5p"><a href="../../blog/" class="x5q"><svg width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>Înapoi la blog</a><div class="x5r">AI &amp; ML</div></div><div class="x5s"><h1 class="x5t">De ce computer vision-ul nu rezolvă singur problemele de producție</h1><p class="x5u">Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etichetare, edge cases și buy-in-ul oamenilor de pe linia de producție.</p><div class="x5v"><div class="x5w">VB</div><div class="x5x"><div class="x5y">Valentin Bica</div><div class="x5z">CTO · TVL Tech</div></div><div class="x60"><span>12 aprilie 2026</span><span>·</span><span>9 min citire</span></div></div></div></section><section class="x61"><figure class="x62"><div class="x63"></div></figure></section><div class="x52"><div class="art-layout x64"><article class="x65"><div><p class="x66">Toată lumea vrea computer vision pe linia de producție. Demo-ul arată bine — modelul detectează defectele cu 97% acuratețe pe setul de validare, iar PoC-ul rulează curat în Jupyter. Apoi cineva întreabă: "Bun, când îl punem în producție?", și aici începe partea grea.</p><p class="x66">În ultimii doi ani am livrat trei proiecte de computer vision pentru clienți industriali. Toate au pornit de la același entuziasm. Toate au întâlnit aceleași patru tipuri de probleme. Iată ce am învățat.</p><h2 id="modelul-nu-e-proiectul" class="x67">Modelul nu e proiectul</h2><p class="x66">Cea mai persistentă greșeală — și o facem și noi, nu doar clienții — este să tratezi modelul ca pe deliverable-ul principal. Modelul este 20% din proiect. Restul este infrastructura care îl ține în viață: pipeline-ul de etichetare, monitorizarea drift-ului, mecanismul de rollback când iese ceva prost, și interfața prin care operatorii umani pot suprascrie deciziile lui.</p><p class="x66">Echipa de ML care livrează doar modelul este ca o echipă de chef care livrează doar rețeta. E nevoie de bucătărie, ingrediente, livrare, și cineva care curăță vasele.</p><h2 id="edge-cases-urile-sunt-80-din-munc" class="x67">Edge cases-urile sunt 80% din muncă</h2><p class="x66">Pe setul de antrenament, defectele sunt clare. În realitate, lumina se schimbă, banda transportoare are o zgârietură care arată ca un crack, iar piesa numărul 4 care se mișcă mai încet la fiecare a treia tură creează o umbră ciudată.</p><ul class="x68"><li class="x69"><span class="x6a"></span>Schimbarea de lumină între tura de zi și cea de noapte</li><li class="x69"><span class="x6a"></span>Murdăria pe lentilă după 3 zile fără curățare</li><li class="x69"><span class="x6a"></span>Variațiile de lot la materia primă</li><li class="x69"><span class="x6a"></span>Vibrațiile mecanice care strică cadrul exact când se face captura</li></ul><p class="x66">Niciuna dintre astea nu apare în datele de antrenament. Toate apar în primele două săptămâni de producție.</p><h2 id="etichetarea-nu-se-termin-niciodat" class="x67">Etichetarea nu se termină niciodată</h2><p class="x66">Inițial planificăm 10.000 de imagini etichetate. Estimarea naivă: o săptămână cu trei oameni. Realitatea: trei luni cu un workflow de revizuire în două nivele, pentru că etichetatorul de prim nivel face greșeli pe care doar un specialist le prinde.</p><blockquote class="x6b"><p class="x6c">"Datele bune sunt mai valoroase decât arhitecturile bune. Este lecția pe care o repetăm la fiecare proiect."</p><footer class="x6d">— Echipa AI, TVL</footer></blockquote><h2 id="buy-in-ul-de-pe-linia-de-producie" class="x67">Buy-in-ul de pe linia de producție</h2><p class="x66">Operatorii de pe linie sunt reflexiv defensivi când apare un sistem AI. Pentru ei, ai două opțiuni: ori vine să-i înlocuiască, ori vine să le facă raportul mai detaliat când greșesc. Ambele sunt rele.</p><p class="x66">Soluția care funcționează: pune sistemul lângă ei, nu deasupra. Modelul propune, operatorul confirmă sau infirmă. La început acuratețea pare lentă, dar se acumulează feedback în timp real care îmbunătățește modelul mai rapid decât orice training set.</p><aside class="x6e"><p class="x6f">Regulă de aur: dacă operatorul nu poate explica unui coleg ce face sistemul, sistemul nu e gata.</p></aside><h2 id="concluzie" class="x67">Concluzie</h2><p class="x66">Computer vision-ul rezolvă probleme reale. Dar nu rezolvă singur — rezolvă împreună cu o echipă care înțelege producția, cu un pipeline de date care se actualizează zilnic, și cu operatori care îl folosesc ca pe un coleg, nu ca pe un șef.</p><p class="x66">Dacă te apropii de un proiect de genul ăsta și vrei să discutăm — fără hype, fără vânzare — scrie-ne.</p></div><div class="x6g"><span class="x6h">Computer Vision</span><span class="x6h">MLOps</span><span class="x6h">Producție</span></div></article><aside><nav class="x6i"><div class="x6j">Cuprins</div><ol class="x6k"><li><a href="#modelul-nu-e-proiectul" class="x6l"><span class="x6m">01</span>Modelul nu e proiectul</a></li><li><a href="#edge-cases-urile-sunt-80-din-munc" class="x6n"><span class="x6m">02</span>Edge cases-urile sunt 80% din muncă</a></li><li><a href="#etichetarea-nu-se-termin-niciodat" class="x6n"><span class="x6m">03</span>Etichetarea nu se termină niciodată</a></li><li><a href="#buy-in-ul-de-pe-linia-de-producie" class="x6n"><span class="x6m">04</span>Buy-in-ul de pe linia de producție</a></li><li><a href="#concluzie" class="x6n"><span class="x6m">05</span>Concluzie</a></li></ol></nav></aside></div></div><section class="x6o"><div class="x53"><div class="x6p">Citește și</div><h2 class="x6q">Articole conexe</h2><div class="x6r"><a href="../../blog/agentic-framework-cotare/" data-article="agentic-framework-cotare" data-cat="Case Study" class="x6s"><div class="x6t">Case Study</div><h3 class="x6u">Agentic framework pentru cotare automată: cum am scalat la mii de cereri pe zi</h3><div class="x6v">14 min · 26 februarie 2026</div></a></div></div></section><footer class="x3z"><div class="tvl-footer-grid x40"><div><div class="x41"><img src="../../assets/logo-mark.svg" width="36" height="36" alt=""><span class="x42">TVL.TECH</span></div><div class="x43">Studio de software ce construiește sisteme AI, blockchain și imersive pentru companii care au nevoie de mai mult decât soluții off-the-shelf.</div></div><div><div class="x44">Studio</div><ul class="x45"><li><a href="../../#servicii" class="x46">Servicii</a></li><li><a href="../../#proiecte" class="x46">Proiecte</a></li><li><a href="../../#cum-lucram" class="x46">Proces</a></li><li><a href="#" class="x46">Cariere</a></li></ul></div><div><div class="x44">Capabilități</div><ul class="x45"><li><a href="#" class="x46">AI &amp; Vision</a></li><li><a href="#" class="x46">Agentic AI &amp; Data</a></li><li><a href="#" class="x46">Blockchain</a></li><li><a href="#" class="x46">Software custom</a></li></ul></div><div><div class="x44">Contact</div><div class="x25"><div><div class="x47">Email</div><a href="mailto:contact@tvl.technology" class="x48">contact@tvl.technology</a></div><div><div class="x47">Telefon</div><a href="tel:+352621477866" class="x49">+352 621 477 866</a><a href="tel:+40744397900" class="x49">+40 744 397 900</a></div><div><div class="x47">Birou</div><div class="x4a">Strada Nerva Traian 27-33,<br>București 031042, RO</div></div></div></div></div><div class="tvl-footer-bottom x4b"><div class="x4c">© 2026 Triumvirate Labs SRL · TVL Tech este marcă înregistrată a Triumvirate Labs SRL</div><div class="x4d">S E E   T H E   U N S E E N</div></div></footer></div></div>
+<div id="contact-modal" class="modal-wrap modal-backdrop x4e" hidden=""><div class="tvl-modal-card x4f"><button data-close="" aria-label="Închide" class="x4g">×</button><form id="contact-form" data-subject="Proiect nou"><div class="x4h">Începe un proiect</div><h3 class="x4i">Spune-ne problema ta.</h3><div class="x3g"><label class="x4j"><span class="x4k">Numele tău</span><input required="" placeholder="Alexandru Dan" value="" name="name" type="text" class="x4l"></label><label class="x4j"><span class="x4k">Email</span><input required="" placeholder="alex@compania-ta.ro" value="" name="email" type="email" class="x4l"></label><label class="x4j"><span class="x4k">Ce încerci să rezolvi?</span><textarea required="" rows="4" placeholder="Câteva propoziții sunt suficiente." name="brief" class="x4m"></textarea></label><button type="submit" class="x4n">Trimite cererea</button></div><p class="contact-note">Butonul deschide aplicația ta de email cu mesajul completat. Ne poți scrie și direct la contact@tvl.technology.</p></form></div></div>
+<script src="../../js/site.js" defer></script>
+</body>
+</html>
