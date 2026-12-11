@@ -8,7 +8,15 @@ This is the work-in-progress version of the new TVL Tech website (not indexed). 
 
 - [Home (RO)](https://tvl-tech-org.github.io/tvl-website/): services (AI, blockchain, custom software), how the team works, projects, leadership, contact.
 - [Home (EN)](https://tvl-tech-org.github.io/tvl-website/en/): English version of the home page.
-- [Blog (RO)](https://tvl-tech-org.github.io/tvl-website/blog/): engineering notes from TVL projects.
+- [Blog (RO)](https://tvl-tech-org.github.io/tvl-website/blog/) and [Blog (EN)](https://tvl-tech-org.github.io/tvl-website/en/blog/): engineering notes from TVL projects and monthly AI market updates (the monthly updates are in English).
+- [About](https://tvl-tech-org.github.io/tvl-website/about/): mission, values, leadership team, offices in Bucharest and Luxembourg.
+- [Artificial Intelligence services](https://tvl-tech-org.github.io/tvl-website/services/ai/), [Blockchain Infrastructure](https://tvl-tech-org.github.io/tvl-website/services/blockchain/), [Custom Software Development](https://tvl-tech-org.github.io/tvl-website/services/custom-software/).
+- [AI Chatbots](https://tvl-tech-org.github.io/tvl-website/ai-chatbots/): two chatbot products with video demos.
+- [Case studies](https://tvl-tech-org.github.io/tvl-website/portfolio/): Fonduri Structurale, Brainactive AI, New Silk Road Network.
+- [ISO certifications](https://tvl-tech-org.github.io/tvl-website/iso-certifications/): ISO 9001 and ISO 27001.
+- [Contact](https://tvl-tech-org.github.io/tvl-website/contact/) and [Terms and privacy](https://tvl-tech-org.github.io/tvl-website/terms-and-conditions/).
+
+The English pages listed above were moved from www.tvl.tech and keep the same paths (for example /blog/<slug>/ and /services/ai/), so the old addresses keep working after the domain move.
 
 ## Related
 

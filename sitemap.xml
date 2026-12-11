@@ -14,11 +14,167 @@
   </url>
   <url>
     <loc>https://tvl-tech-org.github.io/tvl-website/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://tvl-tech-org.github.io/tvl-website/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvl-tech-org.github.io/tvl-website/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvl-tech-org.github.io/tvl-website/blog/"/>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/en/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://tvl-tech-org.github.io/tvl-website/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvl-tech-org.github.io/tvl-website/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvl-tech-org.github.io/tvl-website/blog/"/>
   </url>
   <url>
     <loc>https://tvl-tech-org.github.io/tvl-website/blog/computer-vision-productie/</loc>
+    <lastmod>2026-04-12</lastmod>
   </url>
   <url>
     <loc>https://tvl-tech-org.github.io/tvl-website/blog/agentic-framework-cotare/</loc>
+    <lastmod>2026-02-26</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-november-2026/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-october-2026/</loc>
+    <lastmod>2026-11-02</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-september-2026/</loc>
+    <lastmod>2026-09-25</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-august-2026/</loc>
+    <lastmod>2026-09-01</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-july-2026/</loc>
+    <lastmod>2026-07-29</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-june-2026/</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-may-2026/</loc>
+    <lastmod>2026-05-28</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-april-2026/</loc>
+    <lastmod>2026-04-29</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-march-2026/</loc>
+    <lastmod>2026-03-31</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-february-2026/</loc>
+    <lastmod>2026-02-23</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-january-2026/</loc>
+    <lastmod>2026-01-29</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-december-2025/</loc>
+    <lastmod>2025-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/ai-market-updates-november-2025/</loc>
+    <lastmod>2025-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/top-ai-news-august-2025/</loc>
+    <lastmod>2025-08-25</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/top-ai-news-july-2025/</loc>
+    <lastmod>2025-07-25</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/the-battle-for-ai-supremacy/</loc>
+    <lastmod>2025-02-27</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/deep-research-ai-the-future-of-smart-decision-making-for-business-leaders/</loc>
+    <lastmod>2025-02-17</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/deepseek-revolution-the-day-the-ai-revolution-came-to-a-halt/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/eu-ai-act-unacceptable-ai-practices-and-examples/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/how-ai-influences-election-campaigns-examples-of-disinformation/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/over-100-000-youtube-videos-used-to-train-generative-ai-for-apple-nvidia-anthropic-and-salesforce/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/the-biggest-it-outage-in-history-impacts-businesses-globally/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/the-eus-ai-act-a-step-towards-regulation-but-what-could-go-wrong/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/tvl-tech-iso-certifications/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/blog/when-well-have-job-interviews-conducted-by-robots-the-impact-of-ai-in-hr/</loc>
+    <lastmod>2025-02-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/about/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/services/ai/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/services/blockchain/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/services/custom-software/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/ai-chatbots/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/portfolio/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/project/brainactive-ai/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/project/fonduri-structurale/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/project/new-silk-road-network/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/team/alex-dan/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/team/vali-bica/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/team/liviu-marin/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/iso-certifications/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/contact/</loc>
+  </url>
+  <url>
+    <loc>https://tvl-tech-org.github.io/tvl-website/terms-and-conditions/</loc>
   </url>
 </urlset>
