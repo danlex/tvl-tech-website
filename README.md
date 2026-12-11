@@ -8,7 +8,11 @@ The website is plain HTML, CSS and vanilla JavaScript, served by GitHub Pages fr
 index.html                    Romanian home page (lang="ro")
 en/index.html                 English home page
 blog/index.html               Blog index (Romanian)
-blog/<slug>/index.html        One folder per article
+en/blog/index.html            Blog index (English)
+blog/<slug>/index.html        One folder per article (Romanian and English articles share /blog/)
+about/, contact/, portfolio/, project/<slug>/, services/<ai|blockchain|custom-software>/,
+team/<slug>/, ai-chatbots/, iso-certifications/, terms-and-conditions/
+                              English pages moved from www.tvl.tech, at the same paths
 css/site.css                  All styles
 js/site.js                    Menu, contact window, project previews, blog filter, scroll reveal, hero animation
 img/                          Images used by the pages
@@ -19,6 +23,7 @@ sitemap.xml, robots.txt, llms.txt
 - Text lives in the HTML, so search engines and AI assistants can read it without running JavaScript. A change to the Romanian page needs the same change in `en/index.html`.
 - The contact form does not send anything by itself. It opens the visitor's email app with the message filled in, addressed to contact@tvl.technology.
 - `css/site.css` was generated once from the React prototype. Classes named `x…` hold what were inline React styles; it is fine to rename them as the CSS is cleaned up.
+- The English blog posts and pages were moved from the Webflow site www.tvl.tech in December 2026. They keep the old paths, so links to www.tvl.tech keep working once the domain points here (GitHub Pages serves `/about` as `/about/`). Images were downloaded and converted to WebP under `img/blog/`, `img/project/` and `img/pages/`.
 - `ui_kits/tvl_marketing/` is the earlier React prototype. It is kept as a design reference and is marked `noindex`.
 
 ---
