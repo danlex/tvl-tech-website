@@ -25,6 +25,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/site.css">
+  
+  
+  
+<script src="../js/site.js" defer></script>
   <script type="application/ld+json">{
  "@type": "Organization",
  "@id": "https://www.tvl.tech/#organization",
@@ -47,14 +51,71 @@
   "@type": "Organization",
   "@id": "https://alexandrudan.com/#triumvirate-labs",
   "name": "Triumvirate Labs SRL",
-  "legalName": "Triumvirate Labs SRL"
+  "legalName": "Triumvirate Labs SRL",
+  "address": {
+   "@type": "PostalAddress",
+   "addressCountry": "RO"
+  },
+  "founder": [
+   {
+    "@id": "https://alexandrudan.com/#person"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://www.tvl.tech/team/liviu-marin/#person",
+    "name": "Liviu Marin"
+   },
+   {
+    "@type": "Person",
+    "@id": "https://www.tvl.tech/team/vali-bica/#person",
+    "name": "Valentin Bica"
+   }
+  ],
+  "brand": {
+   "@id": "https://www.tvl.tech/#organization"
+  }
  },
  "sameAs": [
   "https://www.tvl.tech/",
   "https://tvltech.lu/",
   "https://www.tvl.technology/"
  ],
- "@context": "https://schema.org"
+ "@context": "https://schema.org",
+ "alternateName": [
+  "TVL Technology"
+ ],
+ "location": [
+  {
+   "@type": "Place",
+   "name": "TVL Tech Bucharest",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Strada Nerva Traian 27-33",
+    "addressLocality": "București",
+    "postalCode": "031042",
+    "addressCountry": "RO"
+   }
+  },
+  {
+   "@type": "Place",
+   "name": "TVL Tech Luxembourg",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "48, Rue de la Toison d'Or",
+    "addressLocality": "Luxembourg",
+    "postalCode": "L-2265",
+    "addressCountry": "LU"
+   }
+  }
+ ],
+ "knowsAbout": [
+  "Artificial intelligence",
+  "Generative AI",
+  "AI chatbots",
+  "Blockchain",
+  "EBSI",
+  "Custom software development"
+ ]
 }</script>
   <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -62,6 +123,14 @@
  "url": "https://danlex.github.io/tvl-tech-website/contact/",
  "about": {
   "@id": "https://www.tvl.tech/#organization"
+ },
+ "@id": "https://danlex.github.io/tvl-tech-website/contact/#webpage",
+ "isPartOf": {
+  "@id": "https://danlex.github.io/tvl-tech-website/#website"
+ },
+ "inLanguage": "en",
+ "breadcrumb": {
+  "@id": "https://danlex.github.io/tvl-tech-website/contact/#breadcrumb"
  }
 }</script>
   <script type="application/ld+json">{
@@ -100,9 +169,44 @@
     "text": "Yes, we provide post-development support and maintenance. We know software needs regular updates, bug fixes, and improvements, so we offer flexible support plans to keep your solution running smoothly and efficiently."
    }
   }
+ ],
+ "@id": "https://danlex.github.io/tvl-tech-website/contact/#faq",
+ "url": "https://danlex.github.io/tvl-tech-website/contact/",
+ "inLanguage": "en"
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "WebSite",
+ "@id": "https://danlex.github.io/tvl-tech-website/#website",
+ "name": "TVL Tech",
+ "url": "https://danlex.github.io/tvl-tech-website/",
+ "inLanguage": [
+  "ro",
+  "en"
+ ],
+ "publisher": {
+  "@id": "https://www.tvl.tech/#organization"
+ }
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "@id": "https://danlex.github.io/tvl-tech-website/contact/#breadcrumb",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://danlex.github.io/tvl-tech-website/en/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Contact",
+   "item": "https://danlex.github.io/tvl-tech-website/contact/"
+  }
  ]
 }</script>
-<script src="../js/site.js" defer></script>
 </head>
 <body>
 <div id="root"><div data-screen-label="TVL Tech · Contact"><header class="x0"><div class="tvl-header-left-gap x1"><a href="../en/" class="x2"><img src="../assets/logo-mark.svg" width="44" height="44" alt="TVL Tech"><span class="x3">TVL.TECH</span></a><nav class="tvl-desktop-nav x4"><a href="../en/#servicii" class="x5">Services</a><a href="../en/#proiecte" class="x5">Projects</a><a href="../en/#despre" class="x5">About</a><a href="../en/blog/" class="x5">Blog</a><a href="../en/#contact" class="x5">Contact</a></nav></div><div class="tvl-desktop-cta x6"><div class="x7"><a class="lang-link xa" data-lang="ro" hreflang="ro" href="../">RO</a><span class="x9">/</span><a class="lang-link x8" data-lang="en" hreflang="en" href="../en/">EN</a></div><a class="xb" href="mailto:contact@tvl.technology" data-contact="">Start a project</a></div><button class="tvl-mobile-burger xc" aria-label="Menu" id="menu-btn" aria-expanded="false" aria-controls="mnav"><div class="xd"><span class="xe"></span><span class="xf"></span><span class="xg"></span></div></button><div id="mnav" hidden="" class="xh"><nav class="xi"><a href="../en/#servicii" class="xj"><span class="xk">01</span><span>Services</span></a><a href="../en/#proiecte" class="xj"><span class="xk">02</span><span>Projects</span></a><a href="../en/#despre" class="xj"><span class="xk">03</span><span>About</span></a><a href="../en/blog/" class="xj"><span class="xk">04</span><span>Blog</span></a><a href="../en/#contact" class="xj"><span class="xk">05</span><span>Contact</span></a></nav><div class="xl"><div class="x7"><a href="../" data-lang="ro" hreflang="ro" class="lang-link xn">RO</a><span class="x9">/</span><a href="../en/" data-lang="en" hreflang="en" class="lang-link xm">EN</a></div><a href="mailto:contact@tvl.technology" data-contact="" class="xo">Start a project</a></div></div></header><section class="x5n"><div class="x5o"></div><div class="x5p"><div class="x5r">Contact</div></div><div class="x5s"><h1 class="x5t">Get in touch</h1><p class="x5u">Tell us what you’re building, we’ll help you scale it.</p></div></section><main class="x52"><div class="pg-wrap"><section class="pg-sec"><div class="pg-card"><h3>Start a project</h3><p>Write to <a href="mailto:contact@tvl.technology">contact@tvl.technology</a> or use the form. It opens your email app with the message ready to send.</p><p style="margin-top:20px"><a class="xb" href="mailto:contact@tvl.technology" data-contact="">Start a project</a></p></div></section><section class="pg-sec"><div class="x6p">Offices</div><h2 class="x6q">Our offices</h2><div class="pg-grid"><div class="pg-card pg-office"><h3>Bucharest</h3><p>Partner with our Bucharest team to bring your vision to life!</p><dl><dt>Address</dt><dd>Strada Nerva Traian 27-33, Bucharest 031042, RO</dd><dt>Phone</dt><dd><a href="tel:+40744397900">+40 744 397 900</a></dd><dt>Email</dt><dd><a href="mailto:contact@tvl.technology">contact@tvl.technology</a></dd></dl></div><div class="pg-card pg-office"><h3>Luxembourg</h3><p>Connect with our Luxembourg experts for innovative solutions!</p><dl><dt>Address</dt><dd>48, Rue de la Toison d&#x27;Or, Luxembourg, L-2265, LU</dd><dt>Phone</dt><dd><a href="tel:+352621477866">+352 621 477 866</a></dd><dt>Email</dt><dd><a href="mailto:contact@tvl.technology">contact@tvl.technology</a></dd></dl></div></div></section><section class="pg-sec"><div class="x6p">FAQ</div><h2 class="x6q">Frequently asked questions</h2><div class="pg-faq"><details><summary>What is your experience in AI development?</summary><p>We have experience developing AI products, including machine learning models, chatbots, predictive analytics, and intelligent automation. We&#x27;ve helped clients integrate AI to drive innovation and improve business performance</p></details><details><summary>What is your experience in blockchain development?</summary><p>Over the past 7 years, we&#x27;ve developed a wide variety of blockchain-based products, serving a range of industries and use cases.</p></details><details><summary>What is the expected timeframe to start a project?</summary><p>Typically, it takes us 1-2 weeks to assemble the project team and begin the product delivery process.</p></details><details><summary>Do you offer support and maintenance once the project is finished?</summary><p>Yes, we provide post-development support and maintenance. We know software needs regular updates, bug fixes, and improvements, so we offer flexible support plans to keep your solution running smoothly and efficiently.</p></details></div></section><div class="pg-cta"><div><h2>Have a project?</h2><p>Talk to our experts. We helped founders and startups to design, develop and launch their projects globally, we can help you.</p></div><a class="xb" href="mailto:contact@tvl.technology" data-contact="">Contact us</a></div></div></main><footer class="x3z"><div class="tvl-footer-grid x40"><div><div class="x41"><img src="../assets/logo-mark.svg" width="36" height="36" alt=""><span class="x42">TVL.TECH</span></div><div class="x43">A software studio building AI, blockchain and immersive systems for companies that need more than off-the-shelf solutions.</div></div><div><div class="x44">Studio</div><ul class="x45"><li><a href="../en/#servicii" class="x46">Services</a></li><li><a href="../en/#proiecte" class="x46">Projects</a></li><li><a href="../en/#cum-lucram" class="x46">Process</a></li><li><a href="../about/" class="x46">About us</a></li><li><a href="../portfolio/" class="x46">Case studies</a></li><li><a href="#" class="x46">Careers</a></li></ul></div><div><div class="x44">Capabilities</div><ul class="x45"><li><a href="../services/ai/" class="x46">AI &amp; Vision</a></li><li><a href="../ai-chatbots/" class="x46">Agentic AI &amp; Data</a></li><li><a href="../services/blockchain/" class="x46">Blockchain</a></li><li><a href="../services/custom-software/" class="x46">Custom software</a></li></ul></div><div><div class="x44">Contact</div><div class="x25"><div><div class="x47">Email</div><a href="mailto:contact@tvl.technology" class="x48">contact@tvl.technology</a></div><div><div class="x47">Phone</div><a href="tel:+352621477866" class="x49">+352 621 477 866</a><a href="tel:+40744397900" class="x49">+40 744 397 900</a></div><div><div class="x47">Office</div><div class="x4a">27-33 Nerva Traian Street,<br>Bucharest 031042, RO</div></div></div></div></div><div class="tvl-footer-bottom x4b"><div class="x4c">© 2026 Triumvirate Labs SRL · TVL Tech is a registered trademark of Triumvirate Labs SRL · <a class="ft-legal" href="../terms-and-conditions/">Terms &amp; privacy</a></div><div class="x4d">S E E   T H E   U N S E E N</div></div></footer></div></div>

@@ -21,6 +21,13 @@ sitemap.xml, robots.txt, llms.txt
 
 - Every page carries `<meta name="robots" content="noindex, follow">` while the site is a work in progress. Remove it, and point `canonical`, `og:url`, `hreflang`, `sitemap.xml` and `llms.txt` at `https://www.tvl.tech/`, only when the site moves to the real domain.
 - Text lives in the HTML, so search engines and AI assistants can read it without running JavaScript. A change to the Romanian page needs the same change in `en/index.html`.
+- SEO and GEO (December 2026):
+  - Every page has JSON-LD for the organization (`https://www.tvl.tech/#organization`, with offices and the parent company Triumvirate Labs SRL and its co-founders), the website, the page itself (`#webpage`) and, on inner pages, a `BreadcrumbList`. Services, case studies, team profiles and articles have their own nodes (`#service`, `#project`, `ProfilePage`, `#article`).
+  - `feed.xml` is an RSS feed of all blog posts, linked from the home and blog pages.
+  - `llms.txt` lists key facts, main pages and every post; `llms-full.txt` holds the full text of the main pages for AI assistants.
+  - `robots.txt` allows all crawlers, including AI crawlers, so they can read the `noindex` tag. `404.html` is the not-found page; it uses `<base href>` with the full site address.
+  - Local images have `width` and `height` to avoid layout shift.
+  - At launch on www.tvl.tech: replace `https://danlex.github.io/tvl-tech-website/` everywhere (HTML, `sitemap.xml`, `robots.txt`, `feed.xml`, `llms.txt`, `llms-full.txt`, `404.html`), remove the `noindex` tags, and keep the organization `@id` unchanged.
 - The contact form does not send anything by itself. It opens the visitor's email app with the message filled in, addressed to contact@tvl.technology.
 - `css/site.css` was generated once from the React prototype. Classes named `x…` hold what were inline React styles; it is fine to rename them as the CSS is cleaned up.
 - The English blog posts and pages were moved from the Webflow site www.tvl.tech in December 2026. They keep the old paths (for example `/about/`, `/services/ai/`, `/blog/<slug>/`), so most links to www.tvl.tech should resolve once the domain points here. Not tested yet: whether GitHub Pages redirects `/about` to `/about/` on this site. Webflow template pages that were not moved (`/product/*`, `/checkout`, `/paypal-checkout`, `/order-confirmation`, `/search`, `/blog-post-category/*`) will return 404. Images were downloaded and converted to WebP under `img/blog/`, `img/project/` and `img/pages/`.

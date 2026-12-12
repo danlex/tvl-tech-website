@@ -1,29 +1,72 @@
 # TVL Tech
 
-> TVL Tech is a software studio in Bucharest working at the intersection of AI, blockchain and custom software. TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania. Leadership: Alexandru Dan (CEO), Valentin Bica (CTO), Liviu Marin (COO).
+> TVL Tech is a software studio in Bucharest and Luxembourg that builds AI, blockchain and custom software for companies. TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania.
 
-This is the work-in-progress version of the new TVL Tech website (not indexed). The current public site is https://www.tvl.tech/.
+This is the work-in-progress version of the new TVL Tech website. Its pages carry noindex until launch on https://www.tvl.tech/.
 
-## Pages
+## Key facts
 
-- [Home (RO)](https://danlex.github.io/tvl-tech-website/): services (AI, blockchain, custom software), how the team works, projects, leadership, contact.
-- [Home (EN)](https://danlex.github.io/tvl-tech-website/en/): English version of the home page.
-- [Blog (RO)](https://danlex.github.io/tvl-tech-website/blog/) and [Blog (EN)](https://danlex.github.io/tvl-tech-website/en/blog/): engineering notes from TVL projects and monthly AI market updates (the monthly updates are in English).
-- [About](https://danlex.github.io/tvl-tech-website/about/): mission, values, leadership team, offices in Bucharest and Luxembourg.
-- [Artificial Intelligence services](https://danlex.github.io/tvl-tech-website/services/ai/), [Blockchain Infrastructure](https://danlex.github.io/tvl-tech-website/services/blockchain/), [Custom Software Development](https://danlex.github.io/tvl-tech-website/services/custom-software/).
-- [AI Chatbots](https://danlex.github.io/tvl-tech-website/ai-chatbots/): two chatbot products with video demos.
-- [Case studies](https://danlex.github.io/tvl-tech-website/portfolio/): Fonduri Structurale, Brainactive AI, New Silk Road Network.
-- [ISO certifications](https://danlex.github.io/tvl-tech-website/iso-certifications/): ISO 9001 and ISO 27001.
-- [Contact](https://danlex.github.io/tvl-tech-website/contact/) and [Terms and privacy](https://danlex.github.io/tvl-tech-website/terms-and-conditions/).
+- Brand: TVL Tech (also written TVL Technology). Website: https://www.tvl.tech/ (this site is the new version, in progress).
+- Legal entity: TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania.
+- Co-founders of Triumvirate Labs SRL: Alexandru Dan (CEO, https://alexandrudan.com/), Valentin Bica (CTO), Liviu Marin (COO).
+- Offices: Strada Nerva Traian 27-33, Bucharest 031042, Romania; 48, Rue de la Toison d'Or, L-2265 Luxembourg.
+- Contact: contact@tvl.technology, +40 744 397 900, +352 621 477 866.
+- Work: artificial intelligence (generative AI, chatbots, computer vision, AI agents), blockchain infrastructure (including EBSI), custom software development.
+- Related: TVL Academy (https://academy.tvl.tech/) for AI training and EU AI Act readiness; TVL Data Transfer (https://data.tvl.tech/).
 
-The English pages listed above were moved from www.tvl.tech and keep the same paths (for example /blog/<slug>/ and /services/ai/).
+## Main pages
 
-## Related
+- [Home (RO)](https://danlex.github.io/tvl-tech-website/): Studio de software ce lucrează la granița între AI, blockchain și sisteme distribuite. Construim sistemul de care afacerea ta chiar are nevoie.
+- [Home (EN)](https://danlex.github.io/tvl-tech-website/en/): A software studio working at the intersection of AI, blockchain and distributed systems. We build the system your business actually needs.
+- [About](https://danlex.github.io/tvl-tech-website/about/): TVL Tech builds AI, blockchain and custom software. Meet the leadership team, our mission, values and offices in Bucharest and Luxembourg.
+- [Artificial Intelligence services](https://danlex.github.io/tvl-tech-website/services/ai/): Make smarter business decisions, deliver highly personalized customer experiences, and develop innovative products that distinguish you from the competition.
+- [Blockchain infrastructure](https://danlex.github.io/tvl-tech-website/services/blockchain/): We empower businesses with decentralized systems designed for security, transparency, and efficiency.
+- [Custom software development](https://danlex.github.io/tvl-tech-website/services/custom-software/): We develop custom software solutions tailored to your unique business needs, ensuring they are scalable, efficient, and aligned with your goals.
+- [AI chatbots](https://danlex.github.io/tvl-tech-website/ai-chatbots/): AI chatbots built by TVL Tech: an AI-powered market research platform and an AI chatbot for document management, with video demos.
+- [Case studies](https://danlex.github.io/tvl-tech-website/portfolio/): Check out our latest projects, where smart solutions and teamwork drive real results for our clients.
+- [Case study: Fonduri Structurale](https://danlex.github.io/tvl-tech-website/project/fonduri-structurale/): Fonduri-Structurale.ro is a premier Romanian platform dedicated to providing in-depth information and support for accessing European and national funding…
+- [Case study: Brainactive AI](https://danlex.github.io/tvl-tech-website/project/brainactive-ai/): TVL Technology collaborated with Brainactive to develop a sophisticated AI platform that automates survey creation and respondent analysis.
+- [Case study: New Silk Road Network](https://danlex.github.io/tvl-tech-website/project/new-silk-road-network/): New Silk Road Network is a Global Logistics Consortium that was formed in response to the challenges posed by the Belt and Road Initiative. The company…
+- [Alexandru Dan, CEO](https://danlex.github.io/tvl-tech-website/team/alex-dan/): Alexandru Dan is a passionate technology evangelist specializing in AI, helping businesses harness cutting-edge innovations to drive growth. With a talent…
+- [Valentin Bica, CTO](https://danlex.github.io/tvl-tech-website/team/vali-bica/): Valentin Bica is a seasoned CTO and Full Stack Developer with deep expertise in AI, Blockchain, and custom web solutions. He has led and architected…
+- [Liviu Marin, COO](https://danlex.github.io/tvl-tech-website/team/liviu-marin/): Liviu Marin brings a wealth of expertise in IT engineering and project management. With experience spanning telecommunications, blockchain, and AI…
+- [ISO certifications](https://danlex.github.io/tvl-tech-website/iso-certifications/): TVL Tech achieves ISO 9001 and ISO 27001 certifications, strengthening its commitment to quality and information security.
+- [Contact](https://danlex.github.io/tvl-tech-website/contact/): Contact TVL Tech in Bucharest or Luxembourg: email contact@tvl.technology, phone +40 744 397 900 or +352 621 477 866.
 
-- [TVL Academy](https://academy.tvl.tech/): AI training for corporate teams, EU AI Act readiness.
-- [TVL Data Transfer](https://data.tvl.tech/): sovereign data layer for AI.
-- [Alexandru Dan](https://alexandrudan.com/): CEO of TVL Tech.
+## Blog
 
-## Contact
+- [Blog (RO)](https://danlex.github.io/tvl-tech-website/blog/) and [Blog (EN)](https://danlex.github.io/tvl-tech-website/en/blog/). RSS: https://danlex.github.io/tvl-tech-website/feed.xml
 
-contact@tvl.technology · +40 744 397 900 · +352 621 477 866
+- [AI Market Updates: Cisco & OpenAI, Claude, AlphaGenome 2, Qwen4-Max and Nvidia Rubin HPC - November 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-november-2026/) (2026-11-28): TVL Tech's monthly AI market roundup for November 2026: news from Cisco & OpenAI, Claude, AlphaGenome 2, Qwen4-Max and Nvidia Rubin HPC.
+- [AI Market Updates: Mistral, OpenAI, Anthropic, Google and xAI - October 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-october-2026/) (2026-11-02): TVL Tech's monthly AI market roundup for October 2026: news from Mistral, OpenAI, Anthropic, Google and xAI.
+- [AI Market Updates: OpenAI, Anthropic, Microsoft & xAI - September 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-september-2026/) (2026-09-25): TVL Tech's monthly AI market roundup for September 2026: news from OpenAI, Anthropic, Microsoft & xAI.
+- [AI Market Updates: Qwen, Mistral, Grok, Gemini, OpenAI - August 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-august-2026/) (2026-09-01): Alibaba launched Qwen3.8-Max, a 2.4T-parameter model with a 1M-token context window, priced at $2/$6 per million tokens.
+- [AI Market Updates: Meta, Claude, Qwen, Gemini, OpenAI - July 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-july-2026/) (2026-07-29): TVL Tech's monthly AI market roundup for July 2026: news from Meta, Claude, Qwen, Gemini, OpenAI.
+- [AI Market Updates: Meta, Claude, Gemini, OpenAI, Perplexity - June 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-june-2026/) (2026-06-29): TVL Tech's monthly AI market roundup for June 2026: news from Meta, Claude, Gemini, OpenAI, Perplexity.
+- [AI Market Updates: Anthropic, OpenAI, Microsoft, Gemini, Qwen - May 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-may-2026/) (2026-05-28): TVL Tech's monthly AI market roundup for May 2026: news from Anthropic, OpenAI, Microsoft, Gemini, Qwen.
+- [AI Market Updates: Gemma, Google, Anthropic, Claude, ChatGPT - April 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-april-2026/) (2026-04-29): TVL Tech's monthly AI market roundup for April 2026: news from Gemma, Google, Anthropic, Claude, ChatGPT.
+- [De ce computer vision-ul nu rezolvă singur problemele de producție](https://danlex.github.io/tvl-tech-website/blog/computer-vision-productie/) (2026-04-12): Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etichetare, edge cases și buy-in-ul oamenilor de pe linia de producție.
+- [AI Market Updates: MWC 2026, NVIDIA, Google, MAI-Microsoft - March 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-march-2026/) (2026-03-31): TVL Tech's monthly AI market roundup for March 2026: news from MWC 2026, NVIDIA, Google, MAI-Microsoft.
+- [Agentic framework pentru cotare automată: cum am scalat la mii de cereri pe zi](https://danlex.github.io/tvl-tech-website/blog/agentic-framework-cotare/) (2026-02-26): Studiu de caz: un orchestrator AI care primește cereri de ofertă pe email, le extrage cu OCR, le clasifică și alocă coduri SAP — fără om în mijloc.
+- [AI Market Updates: Cohere, Lyria, Claude, Gemini, OpenAI - February 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-february-2026/) (2026-02-23): Enterprise AI leader Cohere has officially unveiled Tiny Aya, a new family of open-weight models designed to bring high-performance artificial…
+- [AI Market Updates: Google, Anthropic, Microsoft, OpenAI, MedGemma - January 2026](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-january-2026/) (2026-01-29): TVL Tech's monthly AI market roundup for January 2026: news from Google, Anthropic, Microsoft, OpenAI, MedGemma.
+- [AI Market Updates: SEERC, DeepSeek, AI Trends, Perplexity, Google vs OpenAI, MIT AI - December 2025](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-december-2025/) (2025-12-23): TVL Tech&#x27;s monthly AI market roundup for December 2025: news from SEERC, DeepSeek, Perplexity, Google, OpenAI and MIT.
+- [AI Market Updates: OpenAI, Kosmos, Gemini, Claude November 2025](https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-november-2025/) (2025-11-27): OpenAI announced on Tuesday that it has completed a structural transformation, dividing itself into two distinct entities.
+- [AI Market Updates: GPT-5, Apple & MIT - August 2025](https://danlex.github.io/tvl-tech-website/blog/top-ai-news-august-2025/) (2025-08-25): August 2025 AI market updates: Analysis of GPT-5, Perplexity's bid for Chrome, and critical enterprise adoption trends. Stay ahead of the shifting landscape.
+- [AI Market Updates: Microsoft’s Pivot & The Rise of Reasoning AI](https://danlex.github.io/tvl-tech-website/blog/top-ai-news-july-2025/) (2025-07-25): July 2025 AI Market Updates: Insights on Microsoft's strategic layoffs, Apple's ReALM model, and the new era of reasoning AI. Read the full analysis.
+- [The Battle for AI Supremacy: How Tech Giants Are Fighting for the Future](https://danlex.github.io/tvl-tech-website/blog/the-battle-for-ai-supremacy/) (2025-02-27): Tech giants are in a fierce battle for AI supremacy, raising crucial questions about the future of technology and its impact on society.
+- [Deep Research AI: The Future of Smart Decision-Making for Business Leaders](https://danlex.github.io/tvl-tech-website/blog/deep-research-ai-the-future-of-smart-decision-making-for-business-leaders/) (2025-02-17): What deep research AI tools are and how business leaders can use them to make data-driven decisions faster.
+- [The EU's AI Act: A Step Towards Regulation, But What Could Go Wrong?](https://danlex.github.io/tvl-tech-website/blog/the-eus-ai-act-a-step-towards-regulation-but-what-could-go-wrong/) (2025-02-04): The European Union's ambitious AI Act, designed to ensure artificial intelligence systems respect fundamental rights and values, is set to take effect this…
+- [DeepSeek Revolution: The Day the AI Revolution Came to a Halt](https://danlex.github.io/tvl-tech-website/blog/deepseek-revolution-the-day-the-ai-revolution-came-to-a-halt/) (2025-02-04): On January 27, 2025, the world's press reported on the DeepSeek event that shocked the AI world…
+- [The Biggest IT Outage in History Impacts Businesses Globally](https://danlex.github.io/tvl-tech-website/blog/the-biggest-it-outage-in-history-impacts-businesses-globally/) (2025-02-04): On July 19, 2024, a global IT outage caused widespread disruption across multiple industries worldwide.
+- [When We'll Have Job Interviews Conducted by Robots: The Impact of AI in HR](https://danlex.github.io/tvl-tech-website/blog/when-well-have-job-interviews-conducted-by-robots-the-impact-of-ai-in-hr/) (2025-02-04): Imagine a future where AI assistants handle company hiring processes. Is this risky or beneficial? What if AI algorithms even negotiated salaries?
+- [TVL Tech Achieves ISO 9001 & ISO 27001 Certifications](https://danlex.github.io/tvl-tech-website/blog/tvl-tech-iso-certifications/) (2025-02-04): TVL Tech earns ISO 9001 & ISO 27001, reinforcing its commitment to quality, security, and innovation in building reliable, scalable software solutions.
+- [EU AI Act: Unacceptable AI Practices and Examples](https://danlex.github.io/tvl-tech-website/blog/eu-ai-act-unacceptable-ai-practices-and-examples/) (2025-02-04): Starting August 1, 2024, the EU AI Act officially takes effect, setting new standards for artificial intelligence (AI) use across the European Union.
+- [How AI Influences Election Campaigns: Examples of Disinformation](https://danlex.github.io/tvl-tech-website/blog/how-ai-influences-election-campaigns-examples-of-disinformation/) (2025-02-04): Artificial intelligence is revolutionizing how we create and consume content, but this innovation comes with significant risks, especially regarding…
+- [Over 100,000 YouTube Videos Used to Train Generative AI for Apple, Nvidia, Anthropic, and Salesforce](https://danlex.github.io/tvl-tech-website/blog/over-100-000-youtube-videos-used-to-train-generative-ai-for-apple-nvidia-anthropic-and-salesforce/) (2025-02-04): Recent investigations have revealed that major tech companies, including Apple, Nvidia, Anthropic, and Salesforce, used transcripts from over 173,000 YouTube…
+
+## Optional
+
+- [Full text of the main pages](https://danlex.github.io/tvl-tech-website/llms-full.txt)
+- [Terms and privacy](https://danlex.github.io/tvl-tech-website/terms-and-conditions/)
+- [Alexandru Dan](https://alexandrudan.com/): CEO of TVL Tech; speaking, AI consulting and EU AI Act work.

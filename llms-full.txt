@@ -1,0 +1,666 @@
+# TVL Tech: full text of the main pages
+
+Source: https://danlex.github.io/tvl-tech-website/ (work-in-progress version of https://www.tvl.tech/). Generated 2026-12-12.
+
+## Key facts
+
+- Brand: TVL Tech (also written TVL Technology). Website: https://www.tvl.tech/ (this site is the new version, in progress).
+- Legal entity: TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania.
+- Co-founders of Triumvirate Labs SRL: Alexandru Dan (CEO, https://alexandrudan.com/), Valentin Bica (CTO), Liviu Marin (COO).
+- Offices: Strada Nerva Traian 27-33, Bucharest 031042, Romania; 48, Rue de la Toison d'Or, L-2265 Luxembourg.
+- Contact: contact@tvl.technology, +40 744 397 900, +352 621 477 866.
+- Work: artificial intelligence (generative AI, chatbots, computer vision, AI agents), blockchain infrastructure (including EBSI), custom software development.
+- Related: TVL Academy (https://academy.tvl.tech/) for AI training and EU AI Act readiness; TVL Data Transfer (https://data.tvl.tech/).
+
+
+---
+
+# TVL Tech · Software studio for AI and blockchain
+
+URL: https://danlex.github.io/tvl-tech-website/en/
+
+## What if software helped, not hurt?
+
+TVL Tech is a software studio working at the intersection of AI, blockchain and distributed systems. We don’t deliver templates — we build the system your business actually needs.
+
+### Every product starts with a problem to solve
+
+- 01×We don’t sell AI when it’s not the answer.Half the projects that come our way don’t need AI. We say so. We build what works, not what sounds good in the boardroom.
+
+#### We don’t sell AI when it’s not the answer.
+
+- 02×We don’t hide outsourcing.The team you meet at kickoff is the team that ships. No anonymous freelancers, no sub-contractors in another timezone showing up on Slack.
+
+#### We don’t hide outsourcing.
+
+- 03×We don’t build systems only we can touch.Repository, infrastructure, credentials — all in your name from day one. Documented code, explained decisions, anyone on your team can take over. If we part ways tomorrow, the system keeps running.
+
+#### We don’t build systems only we can touch.
+
+- 04×We don’t deliver pretty demos that never reach production.Whatever we start, we start to last. We don’t build impressions for a single meeting — we build systems that still run three years later.
+
+#### We don’t deliver pretty demos that never reach production.
+
+- 05×We don’t speak in acronyms.If we say something, you understand it. CTO or marketing lead — you get the same clarity. We don’t use technical jargon to justify the billable hour.
+
+#### We don’t speak in acronyms.
+
+
+### From prototype to production. In short iterations.
+
+
+#### Artificial Intelligence
+
+Smarter business decisions, highly personalized customer experiences and products that set you apart. AI that actually moves the needle — not a demo for the board.
+Cutting-edge Generative AI on top of the latest models — GPT-4o, GPT-4 Turbo, Midjourney, DALL-E. AI-driven visual analysis for brand identification, business intelligence and advanced visualization.
+Custom AI chatbots that integrate into multiple platforms, websites and apps. Conversational agents designed to improve customer experience with efficiency and precision.
+Computer vision, machine learning, speech recognition, neural networks, recommendation systems and predictive analytics — to optimize operations and elevate user experience.
+Product validation, technology alignment and resource estimation — so your AI initiatives drive real growth, not just impression.
+NLP solutions — document analysis, question-answer tools and sentiment analysis — for better decisions and better customer engagement.
+
+#### Blockchain
+
+Decentralized systems built for security, transparency and efficiency. Tailored solutions for finance, healthcare, supply chain and real estate that streamline processes, build trust and scale with you.
+We develop and implement smart contracts that automate key blockchain processes. Rigorously tested and audited — security, efficiency, full compliance with project requirements.
+Custom blockchain solutions tailored to your business — architecture, features, and top-level security designed and built from the ground up.
+We integrate blockchain with your existing systems — selecting the right protocols, securely connecting your data, managing the entire process end to end.
+Decentralized applications (dApps) running on blockchain networks — from smart contract to frontend. Secure, scalable, with real user experience.
+We build and deploy private blockchains for full control and privacy. Optimized architecture, ongoing support and seamless integration into your organization.
+
+#### Custom Software
+
+Custom software tailored to your business — scalable, efficient, aligned with your goals. From architecture to implementation, we deliver secure, high-performance systems that integrate with what you already have.
+Complete web development — frontend, backend and key technologies unified into a product that ships on day one.
+We use the leading frontend frameworks — React.js, Vue.js, Angular — to build fast, accessible, pleasant interfaces.
+Robust APIs and services on Python and Node.js — efficient, scalable, built to keep up with your growth.
+No-code and low-code solutions on Webflow and Plant an App — saving you time and budget without compromising on quality.
+Fast, secure deployments on Google Cloud, AWS and Microsoft Azure — built for growth and high availability.
+
+#### Smart platform for EU structural funds
+
+Founders and consultants spend weeks searching through hundred-page funding guides to see if they qualify for a program.
+AI platform with two components: a back-office that automatically processes guides via OCR + LLM and extracts eligibility criteria, and a conversational chatbot that recommends matching programs by industry and region.
+
+#### BrainActive — market research reinvented with AI
+
+Market studies take weeks: brief, questionnaire writing, distribution, data collection. A process where every step is a bottleneck.
+SaaS with an AI assistant ("Brainy") that takes the brief, automatically generates a questionnaire optimized for the study’s goals, and distributes it globally to real respondents. Built in Node.js + Next.js, integrated with GPT-4 via Azure and Function Calling for real-time sync.
+
+#### Cloud platform for software license distribution
+
+Software distributors manage Microsoft, Bitdefender and other partner license portfolios through spreadsheets and manual systems that don’t scale.
+Full cloud platform for license distribution and resale management. Architecture ready for AI integration — portfolio recommendation, demand forecasting, procurement automation.
+
+#### EBSI — European blockchain infrastructure
+
+Digital public services between EU member states cannot securely exchange documents, identities and credentials without a shared trust layer.
+Contribution to EBSI (European Blockchain Services Infrastructure) — distributed blockchain infrastructure at the European level, smart contracts for automating administrative processes between institutions, and the European digital wallet + identity system.
+
+#### Digital transformation with AI and Data Lake
+
+A national distributor handled thousands of email quote requests a day, with unstructured products that had to be manually mapped to SAP codes — slow, error-prone, impossible to scale.
+Quoting application with an Agentic Framework and OCR (Gemini 2.5 Pro). A smart orchestrator distributes products to specialized AI sub-agents that assign SAP codes by business rules. In parallel, a Data Lake on Google Cloud, fed from SAP, Oracle APEX, TMS and e-commerce, provides context for all AI agents.
+
+#### To be Europe’s reference studio for AI and Web3 software.
+
+We help companies and startups ship products that actually work — with cost-effective solutions and engineering done right. We focus on clear communication, mutual respect, and lasting partnerships built on trust and shared success.
+
+#### Products that make an impact, not demos that impress.
+
+We believe a product’s success shouldn’t rely on luck. Every solution we build is shaped to serve the people who use it and to drive real business growth. That’s where every project starts.
+
+#### Leadership team
+
+Three people with complementary backgrounds — product, technology and operations — who are personally accountable for every delivery.
+A passionate technology and AI evangelist, Alexandru helps businesses turn cutting-edge innovation into real growth. He has led over 40 development teams and is focused on making technology accessible and useful for everyday business.
+A seasoned CTO and Full Stack Developer with deep expertise in AI, Blockchain and custom web solutions. He has architected numerous scalable projects, always focused on innovation and efficiency, with a strong background in software engineering and security.
+Liviu brings a wealth of expertise in IT engineering and project management, with experience spanning telecom, blockchain and AI. He excels at running complex technical projects, building high-performance teams and aligning technology with business objectives.
+
+### Notes from the workshop.
+
+
+#### De ce computer vision-ul nu rezolvă singur problemele de producție
+
+Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etichetare, edge cases și buy-in-ul oamenilor de pe linia de producție.
+
+#### Agentic framework pentru cotare automată: cum am scalat la mii de cereri pe zi
+
+Studiu de caz: un orchestrator AI care primește cereri de ofertă pe email, le extrage cu OCR, le clasifică și alocă coduri SAP — fără om în mijloc.
+
+### Tell us your problem.
+
+A short message. We reply within one business day with a free 30-minute scoping call.
+
+---
+
+# About TVL Tech | AI, blockchain and custom software
+
+URL: https://danlex.github.io/tvl-tech-website/about/
+
+### Our mission
+
+At TVL Technologies, our goal is to be Europe's top AI and Web3 development company. We help businesses and startups succeed with cost-effective solutions and expert engineering. We focus on clear communication, mutual respect, and building lasting partnerships based on trust and shared success.
+
+### Our goal
+
+To consistently create successful products that make an impact. We believe that product success shouldn't rely on chance, so we ensure every solution we build serves people and drives business growth. Here's how we make it happen.
+
+### Our core values
+
+
+#### We're here to help
+
+We're not just here to write code – we want to be your technology partner! With years of experience, we’re here to help you create a product that truly stands out.
+
+#### We're professional
+
+You can rely on us for transparency, honesty, respect, and unwavering commitment in everything we do.
+
+#### We're tech-driven
+
+We aim for excellence in everything we do, which means continuously broadening our knowledge and skills.
+
+### Leadership team
+
+
+#### Alexandru Dan
+
+Alexandru Dan is a passionate technology evangelist specializing in AI, helping businesses harness cutting-edge innovations to drive growth. With a talent for transforming big ideas into practical solutions, he has led over 40 development teams and is dedicated to making technology accessible and impactful for everyday business success.
+
+#### Valentin Bica
+
+Valentin Bica is a seasoned CTO and Full Stack Developer with deep expertise in AI, Blockchain, and custom web solutions. He has led and architected numerous scalable projects, always focused on innovation and efficiency. With a strong background in software engineering and security, Valentin brings a passion for pushing digital boundaries and delivering impactful results across various industries.
+
+#### Liviu Marin
+
+Liviu Marin brings a wealth of expertise in IT engineering and project management. With experience spanning telecommunications, blockchain, and AI development, he has successfully led and optimized teams across multiple industries. Liviu excels in managing complex technical projects, fostering high-performance teams, and driving innovation. His unique ability to align technology with business objectives makes him a key leader in steering digital transformation and fueling company growth.
+TVL Tech is a registered trademark of Triumvirate Labs SRL, a company registered in Romania and co-founded by Alexandru Dan, Valentin Bica and Liviu Marin.
+
+### Our offices
+
+
+#### Bucharest
+
+Partner with our Bucharest team to bring your vision to life!
+Address
+Strada Nerva Traian 27-33, Bucharest 031042, RO
+Phone
++40 744 397 900
+Email
+contact@tvl.technology
+
+#### Luxembourg
+
+Connect with our Luxembourg experts for innovative solutions!
+Address
+48, Rue de la Toison d'Or, Luxembourg, L-2265, LU
+Phone
++352 621 477 866
+Email
+contact@tvl.technology
+
+---
+
+# Artificial Intelligence | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/services/ai/
+
+### AI services
+
+
+#### Generative AI
+
+We specialize in building cutting-edge Generative AI solutions using the latest advancements such as GPT-4o, GPT-4 Turbo, GPT-4, GPT-3.5, Midjourney, and DALL-E. Our expertise in AI-driven visual content analysis enhances brand identification, data analysis, business intelligence, and advanced visualization.
+
+#### Smart AI Assistants and Chatbots
+
+We create AI chatbots that effortlessly integrate into multiple platforms, websites, and apps. As an AI services provider, we specialize in developing custom, AI-driven conversational bots designed to enhance client interactions and improve the overall customer experience with efficiency and precision.
+
+#### AI Application Development
+
+We build AI applications like computer vision platforms, machine learning solutions, speech recognition tools, neural networks, recommendation systems, and predictive analytics software to optimize business operations and enhance user experiences.
+
+#### AI Strategy and Consulting
+
+We offer consulting services for product validation, technology alignment, and resource estimation to ensure your AI initiatives drive growth.
+
+#### Natural Language Processing
+
+We create NLP solutions like document analysis, question-answer tools, and sentiment analysis for better decision-making and customer engagement.
+
+### See them in action
+
+Two of the AI chatbots we built, with video demos: AI chatbots.
+
+---
+
+# Blockchain Infrastructure | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/services/blockchain/
+
+### We can help you with
+
+
+#### Smart contract development
+
+We develop and implement smart contracts to automate key blockchain processes, designing the logic for optimal performance. Our smart contracts are rigorously tested and audited to ensure security, efficiency, and full compliance with project requirements.
+
+#### Custom blockchain development
+
+We create custom blockchain solutions tailored to your specific business requirements, building a fully optimized and scalable blockchain from the ground up. Our team designs the architecture, implements necessary features, and ensures top-level security for a reliable and efficient solution.
+
+#### Blockchain Integration
+
+We integrate blockchain technology into your existing systems, ensuring seamless interaction between your infrastructure and the blockchain. Our team manages the entire process, from selecting the right protocols to securely connecting your data, delivering a smooth and efficient integration tailored to your needs.
+
+#### dApp Development
+
+We design and develop decentralized applications (dApps) that run on blockchain networks, ensuring seamless functionality and user experience. Our team handles the entire process, from smart contract creation to frontend development, delivering secure and scalable solutions tailored to your needs.
+
+#### Private Blockchain Development
+
+We build and deploy private blockchains tailored to your business needs, ensuring complete control and privacy. Our team customizes the blockchain’s architecture for optimal performance and scalability, while maintaining robust security. We also provide ongoing support to ensure seamless integration and operation within your organization.
+
+---
+
+# Custom Software Development | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/services/custom-software/
+
+### Custom software services
+
+
+#### Full Stack Development
+
+We offer complete web development services, seamlessly blending frontend, backend, and key technologies to ensure your product's success.
+
+#### Frontend Development
+
+We use leading frontend frameworks such as React.js, Vue.js, and Angular, we build the user interface layer of your product.
+
+#### Backend Development
+
+We use server-side technologies like Python and Node.js for building reliable APIs and services, ensuring efficient and scalable applications.
+
+#### Low-Code Development
+
+We specialize in creating no-code and low-code web solutions that help clients save both time and money, utilizing platforms such as Webflow and Plant an App.
+
+#### Cloud Development
+
+We leverage cloud platforms like Google Cloud, Amazon Web Services, and Microsoft Azure to ensure rapid and secure application deployment.
+
+### Tech stack
+
+
+#### Web Apps and API
+
+
+#### Blockchain and Smart Contracts
+
+
+#### DevOps
+
+
+#### Cloud
+
+
+#### Database
+
+
+#### UI/UX
+
+---
+
+# AI Chatbots | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/ai-chatbots/
+
+### AI-Powered Market Research Platform
+
+Struggling with slow, outdated and expensive research methods?
+This platform gathers insights faster and helps you understand your market on a deeper level, giving you the edge you need to stay ahead.
+
+### AI Chatbot for Document Management
+
+Tired of spending valuable time searching for information in endless documents?
+Discover how our AI Chatbot streamlines document management by intelligently organizing, searching, and delivering the information you need, fast.
+Say goodbye to time-consuming searches and hello to effortless efficiency. This solution organizes, searches, and delivers key insights instantly, so you and your team can focus on what matters.
+
+### Related services
+
+---
+
+# Case studies | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/portfolio/
+
+#### Fonduri Structurale
+
+Fonduri-Structurale.ro is a premier Romanian platform dedicated to providing in-depth information and support for accessing European and national funding opportunities. The platform is a key resource for businesses and organizations seeking non-reimbursable funds, offering consultancy services and the latest news on available funding programs.
+
+#### Brainactive AI
+
+TVL Technology collaborated with Brainactive to develop a sophisticated AI platform that automates survey creation and respondent analysis.
+
+#### New Silk Road Network
+
+New Silk Road Network is a Global Logistics Consortium that was formed in response to the challenges posed by the Belt and Road Initiative. The company offers a platform designed to provide valuable logistical insights and connect partners across Eurasia
+
+---
+
+# Fonduri Structurale case study | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/project/fonduri-structurale/
+
+Project date
+January 31, 2023
+Client
+Fonduri Structurale
+Services
+AI Development
+Website
+www.fonduri-structurale.ro
+
+### Client challenges
+
+Fonduri-Structurale.ro needed a modern, AI-powered platform to handle and analyze the vast array of funding documents and data available. Their previous system lacked the automation and AI capabilities necessary to provide comprehensive, up-to-date funding articles and program listings efficiently. Additionally, users required better navigation tools and support to sift through complex EU funding information.
+
+### Objective
+
+- Develop a Robust Platform: Create a new, state-of-the-art platform from scratch, employing the latest technologies.
+- Implement AI Solutions: Integrate AI to analyze documents, extract key details, and generate accurate funding articles.
+- Enhance User Experience: Introduce user-friendly features and support tools to improve how users interact with funding information.
+- Integrate a Chatbot: Develop an AI-powered chatbot to assist users in navigating funding programs and finding relevant information.
+- Deliver Real-Time Insights: Ensure users receive timely, actionable insights to streamline their search for funding opportunities.
+
+### Solutions
+
+Platform Development:
+- TVL Tech built Fonduri-Structurale.ro from scratch using modern, scalable technologies, ensuring a strong, responsive foundation for future growth and updates.
+AI Integration:
+- Developed and integrated an AI engine that analyzes large volumes of EU funding documents and extracts key details to produce accurate, relevant articles and listings.
+- The AI continuously processes new information to keep the platform’s content up-to-date and comprehensive.
+AI Chatbot:
+- Created an intelligent chatbot that guides users through the complexities of EU funding programs. It responds to user queries by pulling relevant information from the platform’s extensive database.
+- This feature greatly enhances user experience, making it easier for users to find the funding information they need quickly and accurately.
+Enhanced User Interface:
+- Implemented an intuitive UI/UX design to ensure smooth navigation and better engagement for users seeking funding details.
+- The platform’s design focused on simplicity and functionality, making it accessible to a wide range of users, from beginners to experienced professionals.
+
+### Outcome
+
+TVL Tech’s development of Fonduri-Structurale.ro resulted in a cutting-edge, AI-powered platform that significantly improved the process of finding EU funding opportunities. Users benefit from real-time, actionable insights and seamless interactions with the platform, supported by the intelligent chatbot that simplifies complex queries. The comprehensive integration of AI to analyze documents and generate content ensures that the platform remains a reliable, up-to-date resource for funding information.
+This project exemplifies TVL Tech’s ability to leverage advanced technology to create practical, user-focused solutions, demonstrating their commitment to supporting businesses and organizations in navigating the intricate landscape of EU funding.
+
+---
+
+# Brainactive AI case study | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/project/brainactive-ai/
+
+Project date
+September 1, 2024
+Client
+Brainactive.ai
+Services
+AI Development
+Website
+www.brainactive.ai
+
+### Client challenges
+
+Brainactive faced challenges in building an AI-powered platform capable of automating survey creation while targeting specific respondent demographics. The platform needed to simplify complex market research processes, enhance customer engagement, and provide detailed insights across diverse industries and departments such as healthcare, product development, and marketing.
+
+### Objective
+
+The goal was to create a user-friendly, AI-driven platform that automates survey design and integrates global data collection, enabling businesses to generate high-impact insights with minimal effort. Additionally, the platform needed to offer customization across different industries, from HR feedback to customer satisfaction and product development.
+
+### Solutions
+
+TVL Technology developed a comprehensive AI engine, Brainy, to assist users in survey design. By integrating intelligent algorithms, the platform enables precise respondent targeting based on demographic, geographic, and interest parameters. TVL Technology also ensured that the platform provided dynamic survey templates tailored to specific industries, with automated logic and question generation.
+The platform was designed to collect and process data in real time, with advanced visualization tools offering in-depth analytics for key decision-makers. TVL Technology integrated data collection pipelines capable of handling responses from millions of global users, ensuring the platform’s scalability and reliability. Additionally, the AI engine continuously improved the quality of insights by learning from user preferences and feedback, making the platform more intuitive over time.
+
+### Outcome
+
+Brainactive.ai successfully launched its AI-powered market research platform, transforming how businesses approach survey creation and data analytics. With the platform's user-friendly interface and Brainy’s AI-driven assistance, non-experts were able to create professional-grade surveys tailored to their specific research needs. Real-time data analytics allowed businesses to quickly extract valuable insights, speeding up decision-making processes and boosting overall research effectiveness.
+The scalability and customization options of the platform made it accessible to various industries, including technology, healthcare, education, and finance. Brainactive saw significant growth in its user base, and the platform’s global reach allowed companies to access previously untapped markets with ease. Furthermore, TVL Technology’s AI solutions enabled Brainactive to become a leader in the AI-powered research industry, improving user engagement, and increasing customer satisfaction across the board.
+Through this partnership, Brainactive achieved its goal of simplifying the market research process while providing high-quality, actionable insights, making data-driven decision-making more accessible for companies worldwide.
+
+---
+
+# New Silk Road Network case study | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/project/new-silk-road-network/
+
+Project date
+July 31, 2023
+Client
+New Silk Road Network
+Services
+Fullstack Development
+Website
+www.newsilkroadnetwork.com
+
+### Client challenges
+
+NSRN faced several challenges with their existing platform, particularly the use of Joomla for admin panels. The system was outdated and difficult to customize, raising concerns about future updates and security.
+Additionally, there was an increasing demand for customized features as their network expanded, and the outdated design was affecting user experience. The platform needed to be modernized, and its underlying system had to be future-proofed to avoid potential security and compatibility risks.
+
+### Objective
+
+- Modernize the Website: Refresh the website’s design and improve its usability.
+- Streamline Admin Panels: Simplify admin workflows while meeting unique requirements.
+- Future-Proof the System: Move away from Joomla to a more flexible and secure platform.
+- Enhance User Experience: Improve user navigation and interactions on both the website and admin panels.
+- Implement Invoicing System: Develop a system for creating and managing invoices.
+- Database Migration: Migrate existing data from the Joomla system to a new solution.
+- Custom CMS: Build a content management system (CMS) to handle articles and events.
+
+### Solutions
+
+Website Modernization:
+- Redesigned the website using Figma for a more modern look and feel.
+- Implemented the design in Webflow to ensure a responsive and visually updated website.
+Admin Panel Improvement:
+- Conducted user research to understand admin workflows and simplify panel interactions.
+- Developed a custom application using React and NestJS, integrated with the Webflow site, enabling admins to manage content more effectively.
+Infrastructure & Migration:
+- Hosted the platform on DigitalOcean, providing reliable, scalable infrastructure.
+- Migrated all data from the Joomla system, including thousands of articles, to ensure smooth continuity.
+Invoicing System:
+- Built a modern invoicing system to help users create, send, and manage invoices.
+Custom Functionality:
+- Implemented custom features tailored to the client’s needs, including a system for managing articles and events.
+
+### Outcome
+
+- Admin panels are more intuitive and efficient, simplifying management tasks.
+- The website now features an updated design, offering improved usability and a better user experience.
+- By transitioning from Joomla, the platform is more secure and adaptable to future needs.
+- The platform offers a smoother user experience, with improved navigation and interaction.
+- The invoicing system has streamlined financial processes for the client.
+- Successful data migration ensured a seamless transition to the new system.
+TVL Technology provided practical solutions to meet the NSRN’s needs, resulting in a more modern and efficient platform.
+
+---
+
+# Alexandru Dan, CEO, TVL Tech | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/team/alex-dan/
+
+Alexandru Dan is a passionate technology evangelist specializing in AI, helping businesses harness cutting-edge innovations to drive growth. With a talent for transforming big ideas into practical solutions, he has led over 40 development teams and is dedicated to making technology accessible and impactful for everyday business success.
+Personal website: alexandrudan.com. His speaking, EU AI Act and AI consulting work are described there.
+
+### Articles by Alexandru Dan
+
+
+#### AI Market Updates: Cisco & OpenAI, Claude, AlphaGenome 2, Qwen4-Max and Nvidia Rubin HPC - November 2026
+
+
+#### AI Market Updates: Mistral, OpenAI, Anthropic, Google and xAI - October 2026
+
+
+#### AI Market Updates: OpenAI, Anthropic, Microsoft & xAI - September 2026
+
+
+#### AI Market Updates: Qwen, Mistral, Grok, Gemini, OpenAI - August 2026
+
+
+#### AI Market Updates: Meta, Claude, Qwen, Gemini, OpenAI - July 2026
+
+
+#### AI Market Updates: Meta, Claude, Gemini, OpenAI, Perplexity - June 2026
+
+
+#### AI Market Updates: Anthropic, OpenAI, Microsoft, Gemini, Qwen - May 2026
+
+
+#### AI Market Updates: Gemma, Google, Anthropic, Claude, ChatGPT - April 2026
+
+
+#### AI Market Updates: MWC 2026, NVIDIA, Google, MAI-Microsoft - March 2026
+
+
+#### AI Market Updates: Cohere, Lyria, Claude, Gemini, OpenAI - February 2026
+
+
+#### AI Market Updates: Google, Anthropic, Microsoft, OpenAI, MedGemma - January 2026
+
+
+#### AI Market Updates: SEERC, DeepSeek, AI Trends, Perplexity, Google vs OpenAI, MIT AI - December 2025
+
+
+#### AI Market Updates: OpenAI, Kosmos, Gemini, Claude November 2025
+
+
+#### AI Market Updates: GPT-5, Apple & MIT - August 2025
+
+
+#### AI Market Updates: Microsoft’s Pivot & The Rise of Reasoning AI
+
+
+#### The Battle for AI Supremacy: How Tech Giants Are Fighting for the Future
+
+
+#### Deep Research AI: The Future of Smart Decision-Making for Business Leaders
+
+
+#### DeepSeek Revolution: The Day the AI Revolution Came to a Halt
+
+
+#### EU AI Act: Unacceptable AI Practices and Examples
+
+
+#### How AI Influences Election Campaigns: Examples of Disinformation
+
+
+#### Over 100,000 YouTube Videos Used to Train Generative AI for Apple, Nvidia, Anthropic, and Salesforce
+
+
+#### The Biggest IT Outage in History Impacts Businesses Globally
+
+
+#### The EU's AI Act: A Step Towards Regulation, But What Could Go Wrong?
+
+
+#### TVL Tech Achieves ISO 9001 & ISO 27001 Certifications
+
+
+#### When We'll Have Job Interviews Conducted by Robots: The Impact of AI in HR
+
+---
+
+# Valentin Bica, CTO | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/team/vali-bica/
+
+Valentin Bica is a seasoned CTO and Full Stack Developer with deep expertise in AI, Blockchain, and custom web solutions. He has led and architected numerous scalable projects, always focused on innovation and efficiency. With a strong background in software engineering and security, Valentin brings a passion for pushing digital boundaries and delivering impactful results across various industries.
+
+---
+
+# Liviu Marin, COO | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/team/liviu-marin/
+
+Liviu Marin brings a wealth of expertise in IT engineering and project management. With experience spanning telecommunications, blockchain, and AI development, he has successfully led and optimized teams across multiple industries. Liviu excels in managing complex technical projects, fostering high-performance teams, and driving innovation. His unique ability to align technology with business objectives makes him a key leader in steering digital transformation and fueling company growth.
+
+---
+
+# ISO 9001 and ISO 27001 certifications | TVL Tech
+
+URL: https://danlex.github.io/tvl-tech-website/iso-certifications/
+
+### Committed to Excellence: Certified in Quality and Security
+
+At TVL Tech, we focus on building software that is both reliable and secure. Earning ISO 9001 and ISO 27001 certifications reflects our commitment to continuously improving our processes and meeting the highest standards in quality and information security.
+
+### Empowering Growth with Secure and Scalable Technology
+
+TVL Tech is dedicated to developing innovative, high-performance solutions that help businesses operate more efficiently and securely. Our vision is to create technology that empowers organizations to grow with confidence, and our mission is to deliver reliable, scalable, and secure software that meets real business needs while maintaining the highest standards of quality and data protection.
+
+### Tailored Digital Transformation with AI, Web3, and Custom Solutions
+
+TVL Tech approach to digital transformation is built on a client-centric and innovation-driven methodology. By integrating advanced technologies such as Artificial Intelligence (AI), Web3, and custom software solutions, we ensure that each transformation aligns with the unique needs of our clients. Our expertise spans across AI-powered automation, decentralized solutions, and industry-specific innovations, providing businesses with the tools they need to stay competitive. Unlike generic solutions, our tailored strategies and full-cycle support model allow clients to implement scalable, incremental changes that drive measurable results.
+
+### Ensuring Excellence with ISO 9001 Quality Management
+
+ISO 9001 is an internationally recognized standard for quality management, ensuring that our workflows are efficient, consistent, and focused on delivering value. It helps us refine our operations, reduce errors, and provide high-quality solutions that meet client needs and industry requirements.
+
+### Strengthening Security with ISO 27001 Certification
+
+ISO 27001 is the leading standard for information security, providing a structured approach to managing risks and protecting sensitive data. As cybersecurity threats grow more sophisticated, this certification ensures that we have strong measures in place to safeguard information and maintain the integrity of our systems.
+
+### Building Trust Through Certified Quality and Security
+
+For our clients, these certifications reinforce the trust they place in us. They reflect our structured approach to quality and security, ensuring that our software and services are designed to be both dependable and resilient. Our focus remains on delivering technology that supports businesses effectively while protecting their critical data.
+
+### Committed to Continuous Improvement and Excellence
+
+These certifications are part of our broader effort to refine our operations and uphold high professional standards. We will continue to improve, adapt, and ensure that our solutions align with the evolving needs of the businesses we serve.
+“These certifications are a reflection of the way we build software, secure, scalable, and with a commitment to continuous improvement. ISO 9001 strengthens our development processes, while ISO 27001 ensures that security is at the core of everything we do. This is an important step in our mission to deliver reliable, future-proof solutions for our clients.” — Valentin Bica, CTO, TVL Tech
+
+---
+
+# Contact TVL Tech | Bucharest and Luxembourg
+
+URL: https://danlex.github.io/tvl-tech-website/contact/
+
+#### Start a project
+
+Write to contact@tvl.technology or use the form. It opens your email app with the message ready to send.
+Start a project
+
+### Our offices
+
+
+#### Bucharest
+
+Partner with our Bucharest team to bring your vision to life!
+Address
+Strada Nerva Traian 27-33, Bucharest 031042, RO
+Phone
++40 744 397 900
+Email
+contact@tvl.technology
+
+#### Luxembourg
+
+Connect with our Luxembourg experts for innovative solutions!
+Address
+48, Rue de la Toison d'Or, Luxembourg, L-2265, LU
+Phone
++352 621 477 866
+Email
+contact@tvl.technology
+
+### Frequently asked questions
+
+What is your experience in AI development?
+We have experience developing AI products, including machine learning models, chatbots, predictive analytics, and intelligent automation. We've helped clients integrate AI to drive innovation and improve business performance
+What is your experience in blockchain development?
+Over the past 7 years, we've developed a wide variety of blockchain-based products, serving a range of industries and use cases.
+What is the expected timeframe to start a project?
+Typically, it takes us 1-2 weeks to assemble the project team and begin the product delivery process.
+Do you offer support and maintenance once the project is finished?
+Yes, we provide post-development support and maintenance. We know software needs regular updates, bug fixes, and improvements, so we offer flexible support plans to keep your solution running smoothly and efficiently.
