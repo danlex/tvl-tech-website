@@ -12,7 +12,6 @@ A hi-fi, click-thru recreation of a redesigned **tvl.tech** landing page, built 
 | `Hero.jsx` | Black hero, "We solve problems with software." + chevron pattern |
 | `ProblemSolution.jsx` | Four problem→solution rows, the page's center of gravity |
 | `Process.jsx` | "Listen / Build / Ship" three-up on warm paper |
-| `Testimonials.jsx` | Carousel of four client quotes, dark with chevron pattern accent |
 | `CTA.jsx` | Final orange "Tell us your problem." panel |
 | `Footer.jsx` | Studio / Capabilities / Contact + tagline |
 | `ContactModal.jsx` | Two-step contact form (form → confirmation) |
@@ -21,7 +20,6 @@ A hi-fi, click-thru recreation of a redesigned **tvl.tech** landing page, built 
 
 - **Header / hero / CTA buttons** open the contact modal.
 - **ProblemSolution rows** highlight on hover.
-- **Testimonials** has prev/next arrows, dot indicators, and click-to-jump bars.
 - **Contact modal** has a working form with a confirmation state.
 
 ## Notes
