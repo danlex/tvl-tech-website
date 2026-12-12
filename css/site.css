@@ -1,3 +1,45 @@
+/* Fonts: Open Sans, self-hosted (SIL Open Font License 1.1, see fonts/OFL-opensans.txt). Latin and latin-ext subsets only. */
+/* Open Sans italic latin-ext */
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 300 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/open-sans-italic-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Open Sans italic latin */
+@font-face {
+  font-family: 'Open Sans';
+  font-style: italic;
+  font-weight: 300 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/open-sans-italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Open Sans normal latin-ext */
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 300 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/open-sans-normal-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* Open Sans normal latin */
+@font-face {
+  font-family: 'Open Sans';
+  font-style: normal;
+  font-weight: 300 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(../fonts/open-sans-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* site.css: static TVL Tech site. Base rules come from the original React kit (ui_kits/tvl_marketing). */
 [hidden]{display:none!important}
 
@@ -724,7 +766,7 @@ canvas.tvl-squares{pointer-events:none}
   .art-layout>aside{position:static!important}
   .art-layout pre{white-space:pre-wrap;word-break:break-word}
 }
-[data-filter][aria-pressed="true"]{background:#FF4931!important;border-color:#FF4931!important;color:#fff!important}
+[data-filter][aria-pressed="true"]{background:#FF4931!important;border-color:#FF4931!important;color:#000!important}
 [data-filter][aria-pressed="false"]{background:transparent!important}
 /* ---- Migrated tvl.tech content: articles and pages ---- */
 .rt a{color:#FF4931;text-decoration:underline;text-underline-offset:3px}
@@ -767,7 +809,7 @@ canvas.tvl-squares{pointer-events:none}
 .pg-profile{display:grid;gap:40px;grid-template-columns:minmax(200px,320px) 1fr;align-items:start}
 .pg-profile img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid rgba(255,255,255,.08)}
 .pg-card{background:#0a0a0a;border:1px solid rgba(255,255,255,.08);padding:28px;font-family:"Open Sans",sans-serif;color:#c9c7c2}
-.pg-card h3{font-size:22px;font-weight:700;line-height:1.2;color:#fff;margin:0 0 14px}
+.pg-card h2,.pg-card h3{font-size:22px;font-weight:700;line-height:1.2;color:#fff;margin:0 0 14px}
 .pg-card p{font-size:16px;line-height:1.6;margin:0 0 12px}
 .pg-card p:last-child{margin-bottom:0}
 .pg-num{font-family:"Open Sans",sans-serif;font-size:12px;font-weight:700;letter-spacing:.24em;color:#FF4931;margin-bottom:16px}
@@ -816,3 +858,15 @@ canvas.tvl-squares{pointer-events:none}
   .pg-sec{margin-bottom:64px}
   .au-box{position:static}
 }
+
+/* Accessibility fixes (Lighthouse, WCAG 2.1 AA). Same specificity as the rules above, placed last so they win. */
+/* Text on the orange accent: black instead of white (6.3:1 instead of 3.4:1). */
+.xz:not(#_):not(#_),.xb:not(#_):not(#_),.x4x:not(#_):not(#_),.x58:not(#_):not(#_),.x5r:not(#_):not(#_),.x3a:not(#_):not(#_),.x3j:not(#_):not(#_),.x5w:not(#_):not(#_),.xo:not(#_):not(#_),.x4n:not(#_):not(#_){color:var(--tvl-black,#000)}
+/* Small orange labels on the light sections: the site's deep accent (6.5:1 instead of 3:1). */
+.x1t .x17:not(#_):not(#_),.x2f .x1k:not(#_):not(#_),.x2f .x2j:not(#_):not(#_),.x2f .x30:not(#_):not(#_){color:var(--tvl-orange-red,#9E2D1E)}
+/* Large step numbers on black: visible grey (4.2:1, large text). */
+.tvl-ap-num:not(#_):not(#_){color:#707070}
+/* Meta labels on dark cards: the site's tertiary grey (5.9:1 instead of 4.4:1). */
+.x5a:not(#_):not(#_),.x5f:not(#_):not(#_),.x6v:not(#_):not(#_),.pg-meta dt,.pg-card dt{color:#8A8884}
+/* Footer phone links: at least 24px tall tap targets. */
+.x49:not(#_):not(#_){padding:3px 0;min-height:24px}

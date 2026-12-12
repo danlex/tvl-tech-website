@@ -107,6 +107,7 @@ TVL Tech Design System/
 ### Type
 - **Display: Halunke** (Elena Schneider) — used for titles and graphic elements. Italic + Regular only. Where Halunke files are not available, fall back to **Anton** (Google Fonts) as the closest free condensed all-caps match.
 - **Body: Open Sans** (Steve Matteson, Google Fonts) — Regular, Italic, Bold. Used for everything that isn't a headline.
+  On the static site, Open Sans is self-hosted in `fonts/` (variable weight 300–800, normal and italic, latin and latin-ext subsets), declared at the top of `css/site.css`. License: `fonts/OFL-opensans.txt` (SIL Open Font License 1.1).
 - The brand's signature treatment is **wide-tracked uppercase**: `S I N G U L A R I T Y   I S   N E A R`, `letter-spacing: 0.32em`. Use the `.type-tracked-title` class.
 
 ### Backgrounds
