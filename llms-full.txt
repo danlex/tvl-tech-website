@@ -21,7 +21,7 @@ URL: https://danlex.github.io/tvl-tech-website/en/
 
 ## What if software helped, not hurt?
 
-TVL Tech is a software studio working at the intersection of AI, blockchain and distributed systems. We don’t deliver templates — we build the system your business actually needs.
+TVL Tech is a software studio working at the intersection of AI, blockchain and distributed systems. We don’t deliver templates: we build the system your business actually needs.
 
 ### Every product starts with a problem to solve
 
@@ -33,15 +33,15 @@ TVL Tech is a software studio working at the intersection of AI, blockchain and 
 
 #### We don’t hide outsourcing.
 
-- 03×We don’t build systems only we can touch.Repository, infrastructure, credentials — all in your name from day one. Documented code, explained decisions, anyone on your team can take over. If we part ways tomorrow, the system keeps running.
+- 03×We don’t build systems only we can touch.Repository, infrastructure, credentials: all in your name from day one. Documented code, explained decisions, anyone on your team can take over. If we part ways tomorrow, the system keeps running.
 
 #### We don’t build systems only we can touch.
 
-- 04×We don’t deliver pretty demos that never reach production.Whatever we start, we start to last. We don’t build impressions for a single meeting — we build systems that still run three years later.
+- 04×We don’t deliver pretty demos that never reach production.Whatever we start, we start to last. We don’t build impressions for a single meeting: we build systems that still run three years later.
 
 #### We don’t deliver pretty demos that never reach production.
 
-- 05×We don’t speak in acronyms.If we say something, you understand it. CTO or marketing lead — you get the same clarity. We don’t use technical jargon to justify the billable hour.
+- 05×We don’t speak in acronyms.If we say something, you understand it. CTO or marketing lead: you get the same clarity. We don’t use technical jargon to justify the billable hour.
 
 #### We don’t speak in acronyms.
 
@@ -51,37 +51,37 @@ TVL Tech is a software studio working at the intersection of AI, blockchain and 
 
 #### Artificial Intelligence
 
-Smarter business decisions, highly personalized customer experiences and products that set you apart. AI that actually moves the needle — not a demo for the board.
-Cutting-edge Generative AI on top of the latest models — GPT-4o, GPT-4 Turbo, Midjourney, DALL-E. AI-driven visual analysis for brand identification, business intelligence and advanced visualization.
+Smarter business decisions, highly personalized customer experiences and products that set you apart. AI that actually moves the needle, not a demo for the board.
+Cutting-edge Generative AI on top of the latest models: GPT-4o, GPT-4 Turbo, Midjourney, DALL-E. AI-driven visual analysis for brand identification, business intelligence and advanced visualization.
 Custom AI chatbots that integrate into multiple platforms, websites and apps. Conversational agents designed to improve customer experience with efficiency and precision.
-Computer vision, machine learning, speech recognition, neural networks, recommendation systems and predictive analytics — to optimize operations and elevate user experience.
-Product validation, technology alignment and resource estimation — so your AI initiatives drive real growth, not just impression.
-NLP solutions — document analysis, question-answer tools and sentiment analysis — for better decisions and better customer engagement.
+Computer vision, machine learning, speech recognition, neural networks, recommendation systems and predictive analytics, to optimize operations and elevate user experience.
+Product validation, technology alignment and resource estimation, so your AI initiatives drive real growth, not just impression.
+NLP solutions (document analysis, question-answer tools and sentiment analysis) for better decisions and better customer engagement.
 
 #### Blockchain
 
 Decentralized systems built for security, transparency and efficiency. Tailored solutions for finance, healthcare, supply chain and real estate that streamline processes, build trust and scale with you.
-We develop and implement smart contracts that automate key blockchain processes. Rigorously tested and audited — security, efficiency, full compliance with project requirements.
-Custom blockchain solutions tailored to your business — architecture, features, and top-level security designed and built from the ground up.
-We integrate blockchain with your existing systems — selecting the right protocols, securely connecting your data, managing the entire process end to end.
-Decentralized applications (dApps) running on blockchain networks — from smart contract to frontend. Secure, scalable, with real user experience.
+We develop and implement smart contracts that automate key blockchain processes. Rigorously tested and audited: security, efficiency, full compliance with project requirements.
+Custom blockchain solutions tailored to your business: architecture, features, and top-level security designed and built from the ground up.
+We integrate blockchain with your existing systems: selecting the right protocols, securely connecting your data, managing the entire process end to end.
+Decentralized applications (dApps) running on blockchain networks, from smart contract to frontend. Secure, scalable, with real user experience.
 We build and deploy private blockchains for full control and privacy. Optimized architecture, ongoing support and seamless integration into your organization.
 
 #### Custom Software
 
-Custom software tailored to your business — scalable, efficient, aligned with your goals. From architecture to implementation, we deliver secure, high-performance systems that integrate with what you already have.
-Complete web development — frontend, backend and key technologies unified into a product that ships on day one.
-We use the leading frontend frameworks — React.js, Vue.js, Angular — to build fast, accessible, pleasant interfaces.
-Robust APIs and services on Python and Node.js — efficient, scalable, built to keep up with your growth.
-No-code and low-code solutions on Webflow and Plant an App — saving you time and budget without compromising on quality.
-Fast, secure deployments on Google Cloud, AWS and Microsoft Azure — built for growth and high availability.
+Custom software tailored to your business: scalable, efficient, aligned with your goals. From architecture to implementation, we deliver secure, high-performance systems that integrate with what you already have.
+Complete web development: frontend, backend and key technologies unified into a product that ships on day one.
+We use the leading frontend frameworks (React.js, Vue.js, Angular) to build fast, accessible, pleasant interfaces.
+Robust APIs and services on Python and Node.js: efficient, scalable, built to keep up with your growth.
+No-code and low-code solutions on Webflow and Plant an App: saving you time and budget without compromising on quality.
+Fast, secure deployments on Google Cloud, AWS and Microsoft Azure: built for growth and high availability.
 
 #### Smart platform for EU structural funds
 
 Founders and consultants spend weeks searching through hundred-page funding guides to see if they qualify for a program.
 AI platform with two components: a back-office that automatically processes guides via OCR + LLM and extracts eligibility criteria, and a conversational chatbot that recommends matching programs by industry and region.
 
-#### BrainActive — market research reinvented with AI
+#### BrainActive: market research reinvented with AI
 
 Market studies take weeks: brief, questionnaire writing, distribution, data collection. A process where every step is a bottleneck.
 SaaS with an AI assistant ("Brainy") that takes the brief, automatically generates a questionnaire optimized for the study’s goals, and distributes it globally to real respondents. Built in Node.js + Next.js, integrated with GPT-4 via Azure and Function Calling for real-time sync.
@@ -89,21 +89,21 @@ SaaS with an AI assistant ("Brainy") that takes the brief, automatically generat
 #### Cloud platform for software license distribution
 
 Software distributors manage Microsoft, Bitdefender and other partner license portfolios through spreadsheets and manual systems that don’t scale.
-Full cloud platform for license distribution and resale management. Architecture ready for AI integration — portfolio recommendation, demand forecasting, procurement automation.
+Full cloud platform for license distribution and resale management. Architecture ready for AI integration: portfolio recommendation, demand forecasting, procurement automation.
 
-#### EBSI — European blockchain infrastructure
+#### EBSI: European blockchain infrastructure
 
 Digital public services between EU member states cannot securely exchange documents, identities and credentials without a shared trust layer.
-Contribution to EBSI (European Blockchain Services Infrastructure) — distributed blockchain infrastructure at the European level, smart contracts for automating administrative processes between institutions, and the European digital wallet + identity system.
+Contribution to EBSI (European Blockchain Services Infrastructure): distributed blockchain infrastructure at the European level, smart contracts for automating administrative processes between institutions, and the European digital wallet + identity system.
 
 #### Digital transformation with AI and Data Lake
 
-A national distributor handled thousands of email quote requests a day, with unstructured products that had to be manually mapped to SAP codes — slow, error-prone, impossible to scale.
+A national distributor handled thousands of email quote requests a day, with unstructured products that had to be manually mapped to SAP codes: slow, error-prone, impossible to scale.
 Quoting application with an Agentic Framework and OCR (Gemini 2.5 Pro). A smart orchestrator distributes products to specialized AI sub-agents that assign SAP codes by business rules. In parallel, a Data Lake on Google Cloud, fed from SAP, Oracle APEX, TMS and e-commerce, provides context for all AI agents.
 
 #### To be Europe’s reference studio for AI and Web3 software.
 
-We help companies and startups ship products that actually work — with cost-effective solutions and engineering done right. We focus on clear communication, mutual respect, and lasting partnerships built on trust and shared success.
+We help companies and startups ship products that actually work, with cost-effective solutions and engineering done right. We focus on clear communication, mutual respect, and lasting partnerships built on trust and shared success.
 
 #### Products that make an impact, not demos that impress.
 
@@ -111,7 +111,7 @@ We believe a product’s success shouldn’t rely on luck. Every solution we bui
 
 #### Leadership team
 
-Three people with complementary backgrounds — product, technology and operations — who are personally accountable for every delivery.
+Three people with complementary backgrounds (product, technology and operations) who are personally accountable for every delivery.
 A passionate technology and AI evangelist, Alexandru helps businesses turn cutting-edge innovation into real growth. He has led over 40 development teams and is focused on making technology accessible and useful for everyday business.
 A seasoned CTO and Full Stack Developer with deep expertise in AI, Blockchain and custom web solutions. He has architected numerous scalable projects, always focused on innovation and efficiency, with a strong background in software engineering and security.
 Liviu brings a wealth of expertise in IT engineering and project management, with experience spanning telecom, blockchain and AI. He excels at running complex technical projects, building high-performance teams and aligning technology with business objectives.
@@ -125,7 +125,7 @@ Modelele performante sunt doar 20% din proiect. Restul e infrastructură, etiche
 
 #### Agentic framework pentru cotare automată: cum am scalat la mii de cereri pe zi
 
-Studiu de caz: un orchestrator AI care primește cereri de ofertă pe email, le extrage cu OCR, le clasifică și alocă coduri SAP — fără om în mijloc.
+Studiu de caz: un orchestrator AI care primește cereri de ofertă pe email, le extrage cu OCR, le clasifică și alocă coduri SAP, fără om în mijloc.
 
 ### Tell us your problem.
 
@@ -150,7 +150,7 @@ To consistently create successful products that make an impact. We believe that 
 
 #### We're here to help
 
-We're not just here to write code – we want to be your technology partner! With years of experience, we’re here to help you create a product that truly stands out.
+We're not just here to write code: we want to be your technology partner! With years of experience, we’re here to help you create a product that truly stands out.
 
 #### We're professional
 
@@ -618,7 +618,7 @@ For our clients, these certifications reinforce the trust they place in us. They
 ### Committed to Continuous Improvement and Excellence
 
 These certifications are part of our broader effort to refine our operations and uphold high professional standards. We will continue to improve, adapt, and ensure that our solutions align with the evolving needs of the businesses we serve.
-“These certifications are a reflection of the way we build software, secure, scalable, and with a commitment to continuous improvement. ISO 9001 strengthens our development processes, while ISO 27001 ensures that security is at the core of everything we do. This is an important step in our mission to deliver reliable, future-proof solutions for our clients.” — Valentin Bica, CTO, TVL Tech
+“These certifications are a reflection of the way we build software, secure, scalable, and with a commitment to continuous improvement. ISO 9001 strengthens our development processes, while ISO 27001 ensures that security is at the core of everything we do. This is an important step in our mission to deliver reliable, future-proof solutions for our clients.”, Valentin Bica, CTO, TVL Tech
 
 ---
 

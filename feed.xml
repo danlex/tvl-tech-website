@@ -6,7 +6,7 @@
   <atom:link href="https://danlex.github.io/tvl-tech-website/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles on AI, blockchain and custom software from TVL Tech, plus monthly AI market roundups.</description>
   <language>en</language>
-  <lastBuildDate>Sat, 12 Dec 2026 09:14:25 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:45:14 +0000</lastBuildDate>
   <item>
    <title>AI Market Updates: Cisco &amp; OpenAI, Claude, AlphaGenome 2, Qwen4-Max and Nvidia Rubin HPC - November 2026</title>
    <link>https://danlex.github.io/tvl-tech-website/blog/ai-market-updates-november-2026/</link>
@@ -104,7 +104,7 @@
    <pubDate>Thu, 26 Feb 2026 09:00:00 +0000</pubDate>
    <dc:creator>Alexandru Dan</dc:creator>
    
-   <description>Studiu de caz: un orchestrator AI care primește cereri de ofertă pe email, le extrage cu OCR, le clasifică și alocă coduri SAP — fără om în mijloc.</description>
+   <description>Studiu de caz: un orchestrator AI care primește cereri de ofertă pe email, le extrage cu OCR, le clasifică și alocă coduri SAP, fără om în mijloc.</description>
   </item>
   <item>
    <title>AI Market Updates: Cohere, Lyria, Claude, Gemini, OpenAI - February 2026</title>
